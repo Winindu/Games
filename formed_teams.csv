@@ -1,0 +1,501 @@
+TeamID,PlayerID,PlayerName,Game,Role,PersonalityType,SkillLevel
+1,P418,Jack Ray,Chess,Supporter,Unknown,3
+1,P382,Owen Shaw,CS:GO,Attacker,Balanced,10
+1,P463,Wyatt Stone,FIFA,Supporter,Balanced,10
+1,P042,Eli Vance,DOTA 2,Supporter,Balanced,7
+1,P468,Caleb Rhodes,FIFA,Supporter,Unknown,10
+2,P097,Owen Hill,DOTA 2,Attacker,Unknown,10
+2,P291,Isaac Frost,CS:GO,Attacker,Unknown,10
+2,P157,Andrew Hart,DOTA 2,Strategist,Balanced,7
+2,P316,Grayson Lane,CS:GO,Supporter,Unknown,9
+2,P054,Jacob Brooks,Valorant,Strategist,Unknown,7
+3,P487,Christopher Ford,CS:GO,Attacker,Balanced,8
+3,P373,Liam Shaw,DOTA 2,Strategist,Balanced,5
+3,P245,Eli Price,FIFA,Defender,Balanced,4
+3,P180,Noah Hayes,Valorant,Defender,Unknown,9
+3,P411,Isaac Wolfe,DOTA 2,Coordinator,Balanced,2
+4,P205,Nathan Shaw,Valorant,Supporter,Thinker,2
+4,P497,Ryan Hayes,DOTA 2,Coordinator,Balanced,7
+4,P213,Oliver Reed,DOTA 2,Supporter,Unknown,10
+4,P107,Grayson Hill,CS:GO,Defender,Balanced,6
+4,P436,Grayson Blake,FIFA,Supporter,Balanced,6
+5,P077,Noah Cruz,DOTA 2,Coordinator,Balanced,5
+5,P231,Christopher Reed,CS:GO,Supporter,Balanced,2
+5,P430,Ryan Brooks,CS:GO,Strategist,Thinker,6
+5,P247,Eli Ray,FIFA,Strategist,Balanced,6
+5,P298,Isaac Wade,Valorant,Supporter,Thinker,10
+6,P452,Eli Cole,DOTA 2,Coordinator,Balanced,5
+6,P121,Liam Cole,Valorant,Strategist,Balanced,3
+6,P250,Evan Hart,CS:GO,Supporter,Thinker,6
+6,P266,Julian Gray,Chess,Supporter,Balanced,5
+6,P015,Grayson Brooks,DOTA 2,Strategist,Balanced,5
+7,P326,Andrew Vance,DOTA 2,Defender,Unknown,3
+7,P151,Grayson Holt,CS:GO,Attacker,Thinker,3
+7,P199,Wyatt Shaw,CS:GO,Strategist,Unknown,8
+7,P493,Leo Hale,FIFA,Attacker,Balanced,6
+7,P031,Samuel Price,FIFA,Defender,Unknown,10
+8,P385,Mason King,Chess,Strategist,Balanced,3
+8,P307,Owen Wolfe,FIFA,Defender,Unknown,8
+8,P049,Daniel Dale,Valorant,Supporter,Thinker,4
+8,P390,Samuel King,Chess,Defender,Balanced,7
+8,P254,Christopher Dale,DOTA 2,Coordinator,Unknown,10
+9,P008,Luke Frost,DOTA 2,Coordinator,Thinker,4
+9,P038,Henry Wolfe,Valorant,Coordinator,Thinker,4
+9,P189,Caleb Ray,DOTA 2,Attacker,Unknown,2
+9,P004,James Wolfe,CS:GO,Defender,Unknown,9
+9,P034,Christopher Shaw,CS:GO,Attacker,Balanced,9
+10,P048,Andrew Lane,CS:GO,Defender,Unknown,9
+10,P067,Isaac West,CS:GO,Attacker,Thinker,4
+10,P429,Alexander Knox,DOTA 2,Supporter,Balanced,5
+10,P063,Noah Hart,Valorant,Defender,Balanced,4
+10,P024,Grayson Fox,FIFA,Attacker,Unknown,9
+11,P084,Evan Vance,DOTA 2,Attacker,Balanced,4
+11,P032,Alexander Ford,DOTA 2,Supporter,Thinker,2
+11,P461,Evan King,FIFA,Supporter,Balanced,3
+11,P287,Logan Stone,CS:GO,Supporter,Unknown,8
+11,P449,Jacob Cole,CS:GO,Defender,Balanced,8
+12,P193,Ryan Yates,DOTA 2,Supporter,Unknown,10
+12,P089,Logan Cross,Chess,Strategist,Thinker,4
+12,P240,Liam Ford,Valorant,Coordinator,Balanced,4
+12,P445,Luke Price,CS:GO,Coordinator,Balanced,5
+12,P384,David Frost,Chess,Strategist,Balanced,2
+13,P040,Andrew Hayes,CS:GO,Supporter,Thinker,5
+13,P019,Evan Frost,Valorant,Supporter,Balanced,2
+13,P259,Liam Dale,CS:GO,Attacker,Unknown,10
+13,P448,Eli Dale,Valorant,Coordinator,Unknown,9
+13,P030,Nathan Wolfe,Chess,Coordinator,Unknown,9
+14,P383,Grayson Fox,DOTA 2,Coordinator,Unknown,8
+14,P043,Lucas Fox,CS:GO,Defender,Thinker,2
+14,P453,Eli West,FIFA,Strategist,Balanced,2
+14,P325,Julian Holt,Valorant,Supporter,Balanced,7
+14,P265,Andrew Parks,Chess,Defender,Balanced,6
+15,P355,James Fox,DOTA 2,Coordinator,Balanced,7
+15,P289,Jack Hale,DOTA 2,Strategist,Unknown,9
+15,P257,Wyatt West,Valorant,Attacker,Balanced,2
+15,P152,Liam Parks,Chess,Supporter,Thinker,5
+15,P139,Wyatt Blake,CS:GO,Attacker,Balanced,6
+16,P167,Logan Rhodes,Chess,Coordinator,Thinker,5
+16,P365,Owen Cole,Valorant,Coordinator,Balanced,4
+16,P396,Isaac Price,Chess,Attacker,Balanced,2
+16,P268,Wyatt Price,FIFA,Strategist,Unknown,10
+16,P280,Julian Parks,Valorant,Strategist,Balanced,3
+17,P099,Nathan Reed,CS:GO,Attacker,Balanced,5
+17,P116,Ryan Ford,Valorant,Supporter,Unknown,3
+17,P154,Julian Ford,FIFA,Defender,Unknown,1
+17,P330,Evan Parks,DOTA 2,Defender,Thinker,5
+17,P299,Noah Cole,DOTA 2,Supporter,Unknown,10
+18,P459,Evan Wolfe,CS:GO,Strategist,Balanced,4
+18,P401,David Stone,DOTA 2,Strategist,Unknown,9
+18,P041,Isaac Holt,Valorant,Defender,Thinker,5
+18,P168,Leo Blake,FIFA,Coordinator,Thinker,5
+18,P400,Julian Hayes,FIFA,Attacker,Unknown,6
+19,P444,Caleb Lane,Chess,Strategist,Unknown,8
+19,P439,Andrew Stone,CS:GO,Attacker,Balanced,2
+19,P002,Eli Wolfe,FIFA,Attacker,Thinker,6
+19,P253,Eli Stone,Valorant,Supporter,Unknown,10
+19,P117,Samuel Hill,Chess,Attacker,Unknown,5
+20,P406,Noah Wolfe,FIFA,Coordinator,Balanced,4
+20,P333,Julian Knox,DOTA 2,Attacker,Unknown,10
+20,P469,Luke Shaw,Valorant,Strategist,Unknown,6
+20,P277,Owen Ray,FIFA,Coordinator,Unknown,9
+20,P033,Eli King,DOTA 2,Strategist,Thinker,3
+21,P083,Leo Lane,Valorant,Attacker,Thinker,2
+21,P386,Wyatt Reed,DOTA 2,Defender,Balanced,4
+21,P045,Aiden Cross,CS:GO,Supporter,Unknown,9
+21,P087,Jack Hill,Chess,Supporter,Unknown,9
+21,P090,Jack Cole,DOTA 2,Defender,Unknown,3
+22,P498,Aiden Hayes,DOTA 2,Strategist,Unknown,6
+22,P050,Liam Price,Valorant,Coordinator,Thinker,7
+22,P120,Ryan Ford,Valorant,Strategist,Unknown,3
+22,P357,Carter Wade,FIFA,Strategist,Unknown,6
+22,P442,Henry Frost,FIFA,Coordinator,Balanced,2
+23,P105,Alexander Hart,FIFA,Attacker,Unknown,9
+23,P127,Oliver Reed,DOTA 2,Defender,Unknown,3
+23,P103,David Yates,Valorant,Coordinator,Unknown,4
+23,P171,Daniel Shaw,CS:GO,Coordinator,Thinker,7
+23,P085,Logan Reed,FIFA,Coordinator,Unknown,7
+24,P328,Liam Yates,FIFA,Attacker,Balanced,4
+24,P312,Logan Gray,Valorant,Strategist,Unknown,10
+24,P206,Owen Stone,Valorant,Attacker,Unknown,4
+24,P236,Nathan Yates,Chess,Attacker,Thinker,7
+24,P485,Nathan Hale,FIFA,Coordinator,Unknown,3
+25,P062,Jack Ford,DOTA 2,Strategist,Unknown,4
+25,P179,Alexander Fox,CS:GO,Supporter,Thinker,7
+25,P022,Nathan Parks,Valorant,Coordinator,Unknown,3
+25,P421,Owen Brooks,Valorant,Defender,Unknown,10
+25,P143,Julian Gray,DOTA 2,Supporter,Unknown,9
+26,P098,Oliver Yates,Chess,Defender,Unknown,9
+26,P064,Henry Hale,CS:GO,Supporter,Unknown,2
+26,P055,Nathan Holt,Valorant,Strategist,Balanced,4
+26,P286,Carter King,Chess,Defender,Thinker,7
+26,P068,David Shaw,Valorant,Attacker,Unknown,7
+27,P186,Owen Brooks,Chess,Supporter,Unknown,3
+27,P070,Samuel Cole,CS:GO,Strategist,Unknown,2
+27,P133,Luke West,Chess,Defender,Unknown,9
+27,P003,Eli Knox,FIFA,Coordinator,Thinker,8
+27,P144,Oliver Vance,DOTA 2,Coordinator,Unknown,2
+28,P422,Logan Wade,CS:GO,Strategist,Unknown,2
+28,P293,Oliver Vance,Chess,Defender,Unknown,9
+28,P007,Alexander Stone,Valorant,Supporter,Thinker,8
+28,P248,Mason Ray,CS:GO,Supporter,Unknown,3
+28,P243,Wyatt Lane,Chess,Strategist,Unknown,10
+29,P147,Jacob Parks,Chess,Supporter,Unknown,7
+29,P057,Liam Price,DOTA 2,Defender,Thinker,3
+29,P160,Oliver Brooks,Chess,Defender,Unknown,9
+29,P169,Wyatt Frost,DOTA 2,Attacker,Unknown,3
+29,P300,Jacob Gray,Valorant,Attacker,Balanced,2
+30,P129,Liam Dale,Valorant,Supporter,Balanced,7
+30,P176,Caleb Hayes,Chess,Strategist,Thinker,8
+30,P426,Luke Ray,FIFA,Strategist,Unknown,4
+30,P305,Eli Fox,FIFA,Coordinator,Unknown,1
+30,P035,Jacob Knox,DOTA 2,Attacker,Unknown,9
+31,P397,Oliver Vance,Valorant,Supporter,Balanced,7
+31,P403,Jack Hale,CS:GO,Attacker,Balanced,1
+31,P211,David Vance,DOTA 2,Attacker,Balanced,7
+31,P294,Julian Cross,FIFA,Coordinator,Thinker,7
+31,P309,Henry Knox,DOTA 2,Defender,Unknown,9
+32,P346,Jacob Parks,Valorant,Attacker,Balanced,4
+32,P093,Noah Cole,FIFA,Defender,Balanced,3
+32,P409,Luke Hart,DOTA 2,Coordinator,Unknown,10
+32,P215,Samuel Vance,FIFA,Coordinator,Balanced,9
+32,P126,David Price,DOTA 2,Attacker,Thinker,6
+33,P225,Jacob Reed,DOTA 2,Supporter,Unknown,9
+33,P072,Evan Yates,Chess,Strategist,Unknown,2
+33,P131,Leo Dale,CS:GO,Supporter,Unknown,1
+33,P202,Evan King,Valorant,Supporter,Balanced,9
+33,P329,Alexander Ford,CS:GO,Attacker,Thinker,7
+34,P130,James King,Chess,Strategist,Unknown,2
+34,P109,Isaac Brooks,Chess,Supporter,Unknown,1
+34,P226,Ryan Hale,DOTA 2,Strategist,Balanced,9
+34,P052,Alexander Price,FIFA,Attacker,Thinker,9
+34,P420,Aiden Lane,DOTA 2,Defender,Unknown,9
+35,P196,Samuel Cole,Valorant,Coordinator,Unknown,2
+35,P025,Jacob Brooks,Chess,Strategist,Unknown,1
+35,P310,Leo Fox,DOTA 2,Defender,Balanced,9
+35,P200,Andrew Hill,Chess,Attacker,Thinker,9
+35,P227,Noah Lane,FIFA,Attacker,Unknown,9
+36,P029,Henry Ray,CS:GO,Attacker,Thinker,10
+36,P094,Eli Cross,Valorant,Strategist,Balanced,7
+36,P221,Noah King,FIFA,Strategist,Unknown,2
+36,P178,Wyatt Reed,Valorant,Supporter,Unknown,1
+36,P241,Isaac Hill,DOTA 2,Defender,Unknown,3
+37,P246,Andrew Frost,DOTA 2,Strategist,Unknown,2
+37,P320,Logan Cole,FIFA,Attacker,Balanced,9
+37,P135,Aiden Blake,Chess,Coordinator,Thinker,8
+37,P424,Henry Ford,Chess,Attacker,Unknown,3
+37,P297,Caleb Ford,FIFA,Strategist,Unknown,2
+38,P161,Grayson Cross,Valorant,Coordinator,Unknown,10
+38,P081,Julian Price,CS:GO,Supporter,Thinker,10
+38,P175,Eli Fox,Valorant,Defender,Balanced,4
+38,P321,Evan Rhodes,FIFA,Supporter,Unknown,2
+38,P088,Leo Blake,CS:GO,Strategist,Unknown,1
+39,P092,Logan Ray,Chess,Supporter,Unknown,1
+39,P162,James Brooks,CS:GO,Defender,Thinker,10
+39,P069,Aiden Shaw,Valorant,Coordinator,Thinker,10
+39,P220,Luke Yates,FIFA,Coordinator,Balanced,3
+39,P478,Christopher Ray,FIFA,Defender,Unknown,7
+40,P313,Jacob Dale,Valorant,Supporter,Unknown,10
+40,P428,Mason Hill,CS:GO,Defender,Unknown,2
+40,P153,Eli Holt,FIFA,Attacker,Thinker,10
+40,P046,Carter Hill,Chess,Supporter,Balanced,3
+40,P239,Caleb Yates,FIFA,Attacker,Unknown,1
+41,P244,Eli Cruz,DOTA 2,Defender,Balanced,3
+41,P495,Alexander Gray,Valorant,Coordinator,Unknown,10
+41,P158,Oliver Ray,FIFA,Defender,Unknown,3
+41,P165,Andrew West,CS:GO,Supporter,Thinker,10
+41,P322,David Hart,FIFA,Supporter,Balanced,8
+42,P480,Andrew Stone,DOTA 2,Coordinator,Thinker,1
+42,P479,Noah Stone,FIFA,Attacker,Unknown,10
+42,P119,David Cole,CS:GO,Attacker,Balanced,3
+42,P308,Henry Vance,DOTA 2,Defender,Unknown,10
+42,P341,Luke Price,DOTA 2,Supporter,Balanced,8
+43,P500,Wyatt West,Valorant,Defender,Thinker,1
+43,P264,Grayson Stone,Valorant,Supporter,Unknown,9
+43,P285,David Fox,DOTA 2,Coordinator,Balanced,3
+43,P195,Daniel Cross,Chess,Supporter,Balanced,9
+43,P353,Lucas Dale,Valorant,Supporter,Unknown,9
+44,P474,Isaac Cross,FIFA,Attacker,Unknown,3
+44,P324,David Lane,CS:GO,Coordinator,Thinker,10
+44,P056,Aiden West,Chess,Strategist,Balanced,2
+44,P443,Daniel Hill,Chess,Strategist,Unknown,4
+44,P371,Jacob Yates,Chess,Coordinator,Unknown,8
+45,P331,Nathan Rhodes,FIFA,Coordinator,Thinker,10
+45,P462,Carter Holt,FIFA,Defender,Unknown,9
+45,P482,Leo Cole,DOTA 2,Attacker,Unknown,9
+45,P011,Leo Reed,DOTA 2,Attacker,Unknown,2
+45,P174,Isaac Cross,Valorant,Coordinator,Unknown,2
+46,P413,Wyatt Vance,CS:GO,Supporter,Unknown,7
+46,P261,Liam King,Valorant,Coordinator,Unknown,2
+46,P433,Jack Price,DOTA 2,Strategist,Thinker,10
+46,P118,Jack Ray,Valorant,Supporter,Balanced,2
+46,P417,Grayson Vance,FIFA,Attacker,Unknown,4
+47,P434,Jack Gray,Valorant,Coordinator,Thinker,10
+47,P335,Julian Hart,Valorant,Supporter,Unknown,1
+47,P112,Carter Blake,Chess,Attacker,Unknown,2
+47,P350,Aiden Fox,DOTA 2,Strategist,Balanced,8
+47,P026,Grayson Shaw,DOTA 2,Supporter,Thinker,9
+48,P466,David Yates,FIFA,Defender,Unknown,3
+48,P345,Wyatt West,Chess,Coordinator,Unknown,2
+48,P150,Henry Hill,Valorant,Supporter,Thinker,9
+48,P198,Caleb West,FIFA,Coordinator,Balanced,10
+48,P060,Isaac Hale,Chess,Supporter,Balanced,4
+49,P467,Oliver West,FIFA,Strategist,Unknown,9
+49,P311,Ryan Cole,Chess,Coordinator,Balanced,3
+49,P185,Noah Shaw,Valorant,Supporter,Thinker,9
+49,P123,Caleb King,Valorant,Strategist,Balanced,3
+49,P037,Oliver Hale,Valorant,Defender,Unknown,2
+50,P111,James Price,CS:GO,Attacker,Unknown,2
+50,P233,Leo Dale,FIFA,Coordinator,Thinker,9
+50,P071,James Stone,Chess,Defender,Unknown,2
+50,P379,Julian Cross,DOTA 2,Supporter,Unknown,9
+50,P271,Wyatt Frost,Valorant,Defender,Balanced,10
+51,P256,Alexander King,FIFA,Supporter,Unknown,1
+51,P258,Noah Cruz,DOTA 2,Defender,Thinker,9
+51,P023,Ryan Blake,Chess,Supporter,Balanced,3
+51,P476,Jacob Wolfe,Chess,Strategist,Unknown,6
+51,P339,Jacob Frost,FIFA,Coordinator,Balanced,3
+52,P078,Oliver Dale,CS:GO,Supporter,Unknown,8
+52,P416,Luke Brooks,DOTA 2,Strategist,Unknown,3
+52,P009,Samuel Brooks,DOTA 2,Attacker,Unknown,4
+52,P278,Noah Frost,FIFA,Defender,Thinker,9
+52,P218,Julian Fox,Chess,Attacker,Unknown,1
+53,P281,Alexander Cole,CS:GO,Coordinator,Thinker,9
+53,P359,Owen Ray,CS:GO,Supporter,Balanced,10
+53,P303,Leo Hale,DOTA 2,Supporter,Unknown,3
+53,P100,Henry King,DOTA 2,Defender,Unknown,2
+53,P122,Alexander Hill,DOTA 2,Attacker,Unknown,7
+54,P217,Alexander Blake,FIFA,Supporter,Unknown,1
+54,P358,Ryan Blake,CS:GO,Defender,Unknown,6
+54,P283,Oliver Hale,Chess,Attacker,Thinker,9
+54,P432,Grayson Ray,CS:GO,Coordinator,Unknown,10
+54,P334,Aiden Hart,Chess,Attacker,Unknown,3
+55,P207,Aiden Ford,Valorant,Defender,Balanced,5
+55,P395,Jack Cross,DOTA 2,Defender,Unknown,10
+55,P190,Noah Stone,CS:GO,Coordinator,Unknown,1
+55,P363,Noah Parks,Chess,Attacker,Thinker,9
+55,P148,Lucas Cross,FIFA,Strategist,Unknown,1
+56,P369,Noah Vance,Chess,Strategist,Unknown,2
+56,P404,Leo Holt,DOTA 2,Defender,Thinker,9
+56,P375,Luke Cruz,CS:GO,Strategist,Unknown,1
+56,P454,Wyatt Yates,CS:GO,Attacker,Unknown,9
+56,P255,Wyatt Parks,DOTA 2,Coordinator,Unknown,1
+57,P354,Owen Hayes,DOTA 2,Supporter,Unknown,2
+57,P481,Owen Yates,Valorant,Coordinator,Thinker,9
+57,P492,Oliver Brooks,CS:GO,Attacker,Unknown,4
+57,P376,Noah Dale,Valorant,Defender,Unknown,2
+57,P465,Evan Cruz,Chess,Supporter,Unknown,9
+58,P447,Ryan Stone,DOTA 2,Supporter,Unknown,3
+58,P381,Grayson Reed,Chess,Supporter,Unknown,2
+58,P488,Noah Stone,Valorant,Coordinator,Thinker,9
+58,P182,Jack Hayes,Chess,Supporter,Balanced,9
+58,P096,Liam Vance,Valorant,Defender,Balanced,4
+59,P197,Alexander Rhodes,DOTA 2,Attacker,Unknown,2
+59,P209,Lucas Cruz,DOTA 2,Defender,Unknown,10
+59,P491,Andrew Hayes,Valorant,Strategist,Thinker,9
+59,P252,Samuel Vance,CS:GO,Attacker,Unknown,10
+59,P210,Aiden Cole,FIFA,Strategist,Unknown,1
+60,P496,Evan Ford,Valorant,Supporter,Thinker,9
+60,P113,Owen King,FIFA,Strategist,Balanced,3
+60,P490,Mason Knox,Chess,Strategist,Unknown,10
+60,P075,Grayson Yates,Valorant,Defender,Balanced,2
+60,P274,Daniel Shaw,FIFA,Defender,Leader,6
+61,P407,Ryan Dale,DOTA 2,Defender,Unknown,6
+61,P177,Samuel Yates,DOTA 2,Coordinator,Unknown,5
+61,P425,Liam Holt,Chess,Supporter,Unknown,5
+61,P288,Alexander Price,Valorant,Strategist,Thinker,7
+61,P317,Caleb Holt,FIFA,Defender,Leader,6
+62,P214,Mason Lane,DOTA 2,Coordinator,Unknown,5
+62,P484,Liam Brooks,DOTA 2,Supporter,Unknown,5
+62,P380,Ryan Wade,Chess,Defender,Thinker,7
+62,P423,Logan Stone,FIFA,Strategist,Unknown,6
+62,P364,David Vance,Chess,Strategist,Leader,6
+63,P080,Oliver Knox,Chess,Defender,Unknown,5
+63,P337,Caleb Knox,Chess,Attacker,Unknown,5
+63,P366,Liam Price,FIFA,Coordinator,Unknown,5
+63,P389,Lucas Price,DOTA 2,Supporter,Thinker,7
+63,P010,Evan Wade,CS:GO,Attacker,Leader,5
+64,P191,Daniel Fox,Valorant,Attacker,Unknown,4
+64,P212,Oliver Parks,DOTA 2,Defender,Unknown,4
+64,P273,Jacob Hart,FIFA,Strategist,Thinker,6
+64,P323,Wyatt Wade,Chess,Supporter,Unknown,8
+64,P061,Christopher Ford,CS:GO,Attacker,Leader,5
+65,P216,Alexander Yates,Chess,Defender,Unknown,4
+65,P238,Andrew Cruz,CS:GO,Coordinator,Unknown,4
+65,P348,Ryan Stone,CS:GO,Strategist,Thinker,6
+65,P340,Owen Frost,FIFA,Supporter,Unknown,8
+65,P142,Isaac Stone,Chess,Supporter,Leader,5
+66,P267,David Lane,DOTA 2,Coordinator,Unknown,4
+66,P284,Carter Gray,Chess,Defender,Unknown,4
+66,P349,Caleb Dale,Valorant,Attacker,Thinker,6
+66,P367,Nathan Wolfe,FIFA,Supporter,Unknown,8
+66,P302,Carter Hayes,CS:GO,Defender,Leader,5
+67,P237,Liam Cross,DOTA 2,Coordinator,Unknown,5
+67,P457,Lucas Ray,Chess,Attacker,Unknown,5
+67,P132,Leo Ray,CS:GO,Supporter,Unknown,4
+67,P387,Eli Shaw,Chess,Defender,Thinker,6
+67,P398,Jack Holt,DOTA 2,Attacker,Leader,5
+68,P058,Liam Brooks,DOTA 2,Defender,Unknown,5
+68,P149,Logan Blake,Valorant,Strategist,Unknown,5
+68,P095,Carter Vance,Chess,Supporter,Unknown,4
+68,P408,Carter Vance,Chess,Attacker,Thinker,6
+68,P086,Jacob Hill,CS:GO,Attacker,Leader,4
+69,P184,Grayson Hill,DOTA 2,Defender,Unknown,5
+69,P208,Jack Vance,Chess,Strategist,Unknown,5
+69,P021,Henry King,FIFA,Coordinator,Unknown,5
+69,P410,Nathan West,FIFA,Supporter,Thinker,6
+69,P251,Christopher Brooks,Chess,Attacker,Leader,4
+70,P275,Carter West,CS:GO,Defender,Unknown,5
+70,P012,Evan Cruz,Valorant,Supporter,Unknown,3
+70,P464,Owen Lane,DOTA 2,Supporter,Unknown,1
+70,P201,Ryan Hayes,FIFA,Supporter,Thinker,10
+70,P388,Mason Cole,FIFA,Coordinator,Leader,7
+71,P228,Alexander Lane,Chess,Strategist,Unknown,5
+71,P368,Henry Shaw,FIFA,Defender,Unknown,5
+71,P473,Noah Knox,CS:GO,Coordinator,Unknown,4
+71,P451,Lucas Brooks,CS:GO,Attacker,Thinker,6
+71,P319,James Dale,Valorant,Strategist,Leader,4
+72,P020,Mason Blake,CS:GO,Attacker,Thinker,6
+72,P163,Lucas Cole,DOTA 2,Supporter,Unknown,7
+72,P315,Liam Hayes,CS:GO,Strategist,Unknown,5
+72,P427,Alexander Cole,FIFA,Defender,Unknown,5
+72,P419,Nathan Cruz,Valorant,Strategist,Leader,4
+73,P170,Ryan Yates,DOTA 2,Defender,Unknown,7
+73,P203,Mason Cole,FIFA,Strategist,Unknown,7
+73,P230,Andrew Brooks,Valorant,Attacker,Unknown,4
+73,P181,Julian Stone,Chess,Coordinator,Thinker,5
+73,P392,Nathan Hart,CS:GO,Supporter,Leader,4
+74,P232,Samuel Vance,DOTA 2,Supporter,Unknown,7
+74,P393,Andrew Vance,CS:GO,Strategist,Unknown,7
+74,P437,Jack Knox,FIFA,Supporter,Unknown,2
+74,P405,Jacob Dale,CS:GO,Coordinator,Thinker,5
+74,P014,Nathan Rhodes,Chess,Strategist,Leader,4
+75,P051,Caleb West,FIFA,Strategist,Balanced,1
+75,P136,Noah Price,Valorant,Defender,Unknown,10
+75,P053,Owen Frost,Chess,Attacker,Unknown,8
+75,P079,Aiden Shaw,Basketball,Supporter,Thinker,4
+75,P155,Logan Yates,CS:GO,Attacker,Leader,3
+76,P372,David Price,DOTA 2,Strategist,Balanced,1
+76,P128,Evan Yates,CS:GO,Coordinator,Unknown,10
+76,P438,James King,FIFA,Attacker,Unknown,8
+76,P115,Lucas Wolfe,Chess,Defender,Thinker,4
+76,P282,Daniel King,DOTA 2,Defender,Leader,3
+77,P108,Leo West,FIFA,Defender,Balanced,1
+77,P138,Ryan Lane,Chess,Attacker,Unknown,10
+77,P065,Eli Ray,Valorant,Supporter,Unknown,8
+77,P204,Alexander Cross,CS:GO,Coordinator,Thinker,4
+77,P018,Julian Hayes,CS:GO,Supporter,Leader,3
+78,P145,Grayson Ford,FIFA,Supporter,Balanced,1
+78,P074,Noah Hill,Valorant,Strategist,Unknown,10
+78,P470,Ryan Dale,Chess,Attacker,Unknown,8
+78,P229,Luke Lane,CS:GO,Coordinator,Thinker,4
+78,P102,Carter Vance,CS:GO,Supporter,Leader,2
+79,P344,Jacob Ray,Valorant,Defender,Balanced,1
+79,P159,Evan Blake,CS:GO,Strategist,Unknown,10
+79,P125,Wyatt Wade,CS:GO,Coordinator,Unknown,8
+79,P290,Samuel Stone,DOTA 2,Supporter,Thinker,4
+79,P124,Jacob Cruz,FIFA,Supporter,Leader,2
+80,P242,Jack Dale,Chess,Supporter,Unknown,8
+80,P292,Mason Price,CS:GO,Attacker,Thinker,4
+80,P441,Ryan Reed,CS:GO,Defender,Balanced,9
+80,P414,James Gray,Valorant,Strategist,Balanced,1
+80,P352,Alexander Hill,Valorant,Defender,Leader,2
+81,P318,Alexander Hale,Valorant,Supporter,Thinker,4
+81,P156,Jacob Shaw,Valorant,Strategist,Balanced,8
+81,P194,Wyatt Hayes,Chess,Coordinator,Unknown,7
+81,P222,Samuel Yates,CS:GO,Attacker,Unknown,7
+81,P134,Leo Cole,DOTA 2,Defender,Leader,1
+82,P351,David King,FIFA,Coordinator,Thinker,4
+82,P295,Jacob Reed,FIFA,Supporter,Balanced,8
+82,P262,Lucas Hart,Valorant,Attacker,Unknown,7
+82,P415,Logan Hayes,DOTA 2,Strategist,Unknown,7
+82,P494,David West,Valorant,Attacker,Leader,2
+83,P082,Luke Holt,CS:GO,Strategist,Unknown,4
+83,P361,Daniel Gray,FIFA,Supporter,Thinker,4
+83,P314,Nathan Blake,Valorant,Attacker,Balanced,8
+83,P272,Aiden Dale,Valorant,Coordinator,Unknown,7
+83,P483,Andrew Reed,FIFA,Strategist,Leader,1
+84,P391,Carter Ray,Chess,Coordinator,Unknown,7
+84,P460,David Hill,Chess,Attacker,Unknown,7
+84,P455,Jacob Stone,Valorant,Strategist,Unknown,4
+84,P431,Wyatt Rhodes,FIFA,Defender,Thinker,4
+84,P183,Leo Shaw,CS:GO,Coordinator,Leader,8
+85,P006,Liam Ford,Valorant,Defender,Unknown,6
+85,P039,Noah Hayes,DOTA 2,Strategist,Unknown,6
+85,P192,Aiden Ford,Chess,Coordinator,Unknown,6
+85,P016,Samuel Reed,Chess,Attacker,Thinker,4
+85,P223,David Dale,FIFA,Attacker,Leader,10
+86,P104,Andrew Parks,CS:GO,Strategist,Unknown,6
+86,P172,Daniel West,DOTA 2,Defender,Unknown,6
+86,P458,Jack Dale,FIFA,Supporter,Unknown,2
+86,P356,Carter King,Valorant,Supporter,Thinker,3
+86,P336,Andrew Dale,DOTA 2,Coordinator,Leader,10
+87,P472,Samuel Brooks,CS:GO,Attacker,Unknown,7
+87,P446,Caleb Dale,CS:GO,Defender,Unknown,5
+87,P486,Alexander Ford,Chess,Strategist,Unknown,5
+87,P378,Ryan Blake,FIFA,Coordinator,Thinker,3
+87,P017,Noah King,DOTA 2,Defender,Leader,10
+88,P114,Alexander Brooks,Valorant,Strategist,Unknown,6
+88,P137,David Ray,CS:GO,Defender,Unknown,6
+88,P306,James Wade,CS:GO,Coordinator,Unknown,6
+88,P489,Grayson Blake,DOTA 2,Attacker,Thinker,3
+88,P435,Wyatt Reed,DOTA 2,Coordinator,Leader,9
+89,P338,Christopher Holt,Chess,Coordinator,Thinker,2
+89,P110,Jacob Gray,Valorant,Strategist,Balanced,10
+89,P374,Henry Brooks,CS:GO,Supporter,Unknown,7
+89,P412,Liam West,Chess,Attacker,Unknown,4
+89,P146,Luke Fox,Valorant,Supporter,Leader,9
+90,P013,Oliver Reed,CS:GO,Coordinator,Unknown,4
+90,P377,Jacob Wade,Valorant,Defender,Unknown,1
+90,P362,Carter Parks,FIFA,Attacker,Thinker,2
+90,P140,Julian Rhodes,Chess,Strategist,Balanced,10
+90,P188,Daniel Dale,Valorant,Attacker,Leader,9
+91,P399,James Ford,FIFA,Attacker,Unknown,1
+91,P450,Leo Price,CS:GO,Strategist,Thinker,2
+91,P187,Eli Gray,CS:GO,Defender,Balanced,10
+91,P456,Logan Lane,DOTA 2,Supporter,Unknown,7
+91,P027,Eli Knox,FIFA,Coordinator,Leader,8
+92,P036,Isaac Parks,CS:GO,Attacker,Unknown,6
+92,P141,Nathan Rhodes,Chess,Strategist,Unknown,6
+92,P343,Noah Gray,Valorant,Supporter,Unknown,6
+92,P471,Carter Hart,Chess,Defender,Thinker,2
+92,P066,Aiden Rhodes,DOTA 2,Strategist,Leader,8
+93,P276,James Fox,CS:GO,Strategist,Unknown,6
+93,P342,Ryan Hill,CS:GO,Coordinator,Unknown,6
+93,P270,Andrew Holt,Chess,Supporter,Unknown,2
+93,P475,Lucas Hill,Valorant,Attacker,Thinker,2
+93,P047,Daniel Blake,DOTA 2,Attacker,Leader,10
+94,P106,Samuel Hayes,CS:GO,Coordinator,Unknown,1
+94,P028,Samuel Parks,DOTA 2,Strategist,Thinker,1
+94,P327,Jack Hale,FIFA,Attacker,Balanced,10
+94,P269,Jack Price,DOTA 2,Defender,Balanced,7
+94,P394,Owen Stone,CS:GO,Supporter,Leader,8
+95,P234,James Hill,Valorant,Strategist,Balanced,7
+95,P296,Henry Fox,Valorant,Defender,Unknown,8
+95,P249,Samuel Yates,Chess,Attacker,Unknown,2
+95,P059,Mason Rhodes,CS:GO,Coordinator,Thinker,1
+95,P402,Caleb Stone,FIFA,Supporter,Leader,8
+96,P260,Noah Vance,DOTA 2,Strategist,Balanced,7
+96,P301,Daniel Fox,Chess,Coordinator,Unknown,8
+96,P044,Jacob Cruz,FIFA,Defender,Unknown,1
+96,P076,Samuel Hale,Valorant,Supporter,Thinker,1
+96,P091,Christopher Holt,Valorant,Strategist,Leader,7
+97,P279,Aiden Ford,CS:GO,Strategist,Balanced,7
+97,P304,Andrew Blake,Valorant,Coordinator,Unknown,8
+97,P073,Henry Dale,Chess,Attacker,Unknown,1
+97,P101,Jacob Holt,CS:GO,Defender,Thinker,1
+97,P001,Carter Hayes,Chess,Defender,Leader,7
+98,P263,Eli Cruz,FIFA,Coordinator,Thinker,1
+98,P173,Oliver Holt,Chess,Attacker,Unknown,10
+98,P164,Henry Yates,CS:GO,Supporter,Unknown,8
+98,P219,Logan Knox,Chess,Strategist,Unknown,4
+98,P235,Daniel Ford,CS:GO,Defender,Leader,7
+99,P440,Liam Hill,CS:GO,Supporter,Unknown,1
+99,P332,Nathan Yates,FIFA,Supporter,Thinker,1
+99,P166,Aiden Knox,FIFA,Coordinator,Unknown,10
+99,P224,Lucas Knox,DOTA 2,Coordinator,Unknown,10
+99,P370,Andrew Hale,Valorant,Defender,Leader,7
+100,P347,Mason Reed,CS:GO,Strategist,Unknown,8
+100,P005,Luke Dale,Valorant,Strategist,Unknown,9
+100,P360,Henry King,CS:GO,Coordinator,Unknown,1
+100,P477,Jacob Gray,FIFA,Supporter,Thinker,1
+100,P499,Owen Vance,FIFA,Supporter,Leader,7
