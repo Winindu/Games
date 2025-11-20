@@ -1,0 +1,501 @@
+ID,Name,Email,PreferredGame,SkillLevel,PreferredRole,PersonalityScore,PersonalityType
+P001,Carter Hayes,carter.hayes1@example.com,Chess,7,Defender,100,Thinker
+P002,Eli Wolfe,eli.wolfe2@example.com,FIFA,6,Attacker,64,Leader
+P003,Eli Knox,eli.knox3@example.com,FIFA,8,Coordinator,64,Balanced
+P004,James Wolfe,james.wolfe4@example.com,CS:GO,9,Defender,5,Leader
+P005,Luke Dale,luke.dale5@example.com,Valorant,9,Strategist,1,Balanced
+P006,Liam Ford,liam.ford6@example.com,Valorant,6,Defender,3,Leader
+P007,Alexander Stone,alexander.stone7@example.com,Valorant,8,Supporter,59,Balanced
+P008,Luke Frost,luke.frost8@example.com,DOTA 2,4,Coordinator,50,Leader
+P009,Samuel Brooks,samuel.brooks9@example.com,DOTA 2,4,Attacker,5,Leader
+P010,Evan Wade,evan.wade10@example.com,CS:GO,5,Attacker,92,Balanced
+P011,Leo Reed,leo.reed11@example.com,DOTA 2,2,Attacker,24,Balanced
+P024,Grayson Fox,grayson.fox24@example.com,FIFA,9,Attacker,2,Leader
+P025,Jacob Brooks,jacob.brooks25@example.com,Chess,1,Strategist,36,Balanced
+P026,Grayson Shaw,grayson.shaw26@example.com,DOTA 2,9,Supporter,60,Balanced
+P027,Eli Knox,eli.knox27@example.com,FIFA,8,Coordinator,90,Leader
+P028,Samuel Parks,samuel.parks28@example.com,DOTA 2,1,Strategist,54,Balanced
+P029,Henry Ray,henry.ray29@example.com,CS:GO,10,Attacker,56,Thinker
+P030,Nathan Wolfe,nathan.wolfe30@example.com,Chess,9,Coordinator,16,Thinker
+P031,Samuel Price,samuel.price31@example.com,FIFA,10,Defender,14,Balanced
+P032,Alexander Ford,alexander.ford32@example.com,DOTA 2,2,Supporter,65,Thinker
+P033,Eli King,eli.king33@example.com,DOTA 2,3,Strategist,60,Balanced
+P034,Christopher Shaw,christopher.shaw34@example.com,CS:GO,9,Attacker,88,Thinker
+P035,Jacob Knox,jacob.knox35@example.com,DOTA 2,9,Attacker,10,Leader
+P036,Isaac Parks,isaac.parks36@example.com,CS:GO,6,Attacker,38,Thinker
+P037,Oliver Hale,oliver.hale37@example.com,Valorant,2,Defender,25,Balanced
+P038,Henry Wolfe,henry.wolfe38@example.com,Valorant,4,Coordinator,50,Leader
+P039,Noah Hayes,noah.hayes39@example.com,DOTA 2,6,Strategist,18,Thinker
+P040,Andrew Hayes,andrew.hayes40@example.com,CS:GO,5,Supporter,69,Leader
+P041,Isaac Holt,isaac.holt41@example.com,Valorant,5,Defender,53,Thinker
+P042,Eli Vance,eli.vance42@example.com,DOTA 2,7,Supporter,87,Balanced
+P043,Lucas Fox,lucas.fox43@example.com,CS:GO,2,Defender,60,Leader
+P044,Jacob Cruz,jacob.cruz44@example.com,FIFA,1,Defender,35,Leader
+P045,Aiden Cross,aiden.cross45@example.com,CS:GO,9,Supporter,9,Thinker
+P046,Carter Hill,carter.hill46@example.com,Chess,3,Supporter,87,Balanced
+P047,Daniel Blake,daniel.blake47@example.com,DOTA 2,10,Attacker,98,Thinker
+P048,Andrew Lane,andrew.lane48@example.com,CS:GO,9,Defender,29,Thinker
+P049,Daniel Dale,daniel.dale49@example.com,Valorant,4,Supporter,54,Thinker
+P050,Liam Price,liam.price50@example.com,Valorant,7,Coordinator,63,Balanced
+P051,Caleb West,caleb.west51@example.com,FIFA,1,Strategist,86,Thinker
+P052,Alexander Price,alexander.price52@example.com,FIFA,9,Attacker,55,Leader
+P053,Owen Frost,owen.frost53@example.com,Chess,8,Attacker,5,Balanced
+P054,Jacob Brooks,jacob.brooks54@example.com,Valorant,7,Strategist,8,Thinker
+P055,Nathan Holt,nathan.holt55@example.com,Valorant,4,Strategist,82,Thinker
+P056,Aiden West,aiden.west56@example.com,Chess,2,Strategist,81,Thinker
+P057,Liam Price,liam.price57@example.com,DOTA 2,3,Defender,55,Balanced
+P058,Liam Brooks,liam.brooks58@example.com,DOTA 2,5,Defender,30,Thinker
+P059,Mason Rhodes,mason.rhodes59@example.com,CS:GO,1,Coordinator,54,Leader
+P060,Isaac Hale,isaac.hale60@example.com,Chess,4,Supporter,75,Thinker
+P061,Christopher Ford,christopher.ford61@example.com,CS:GO,5,Attacker,96,Thinker
+P062,Jack Ford,jack.ford62@example.com,DOTA 2,4,Strategist,22,Balanced
+P063,Noah Hart,noah.hart63@example.com,Valorant,4,Defender,73,Balanced
+P064,Henry Hale,henry.hale64@example.com,CS:GO,2,Supporter,9,Balanced
+P065,Eli Ray,eli.ray65@example.com,Valorant,8,Supporter,36,Leader
+P066,Aiden Rhodes,aiden.rhodes66@example.com,DOTA 2,8,Strategist,96,Leader
+P067,Isaac West,isaac.west67@example.com,CS:GO,4,Attacker,50,Thinker
+P068,David Shaw,david.shaw68@example.com,Valorant,7,Attacker,49,Thinker
+P069,Aiden Shaw,aiden.shaw69@example.com,Valorant,10,Coordinator,67,Thinker
+P070,Samuel Cole,samuel.cole70@example.com,CS:GO,2,Strategist,40,Thinker
+P071,James Stone,james.stone71@example.com,Chess,2,Defender,38,Thinker
+P072,Evan Yates,evan.yates72@example.com,Chess,2,Strategist,12,Thinker
+P073,Henry Dale,henry.dale73@example.com,Chess,1,Attacker,3,Thinker
+P074,Noah Hill,noah.hill74@example.com,Valorant,10,Strategist,9,Leader
+P075,Grayson Yates,grayson.yates75@example.com,Valorant,2,Defender,79,Thinker
+P076,Samuel Hale,samuel.hale76@example.com,Valorant,1,Supporter,58,Thinker
+P077,Noah Cruz,noah.cruz77@example.com,DOTA 2,5,Coordinator,87,Balanced
+P078,Oliver Dale,oliver.dale78@example.com,CS:GO,8,Supporter,3,Leader
+P079,Aiden Shaw,aiden.shaw79@example.com,Basketball,4,Supporter,50,Balanced
+P080,Oliver Knox,oliver.knox80@example.com,Chess,5,Defender,11,Balanced
+P081,Julian Price,julian.price81@example.com,CS:GO,10,Supporter,61,Thinker
+P082,Luke Holt,luke.holt82@example.com,CS:GO,4,Strategist,43,Balanced
+P083,Leo Lane,leo.lane83@example.com,Valorant,2,Attacker,56,Balanced
+P084,Evan Vance,evan.vance84@example.com,DOTA 2,4,Attacker,82,Thinker
+P085,Logan Reed,logan.reed85@example.com,FIFA,7,Coordinator,48,Leader
+P086,Jacob Hill,jacob.hill86@example.com,CS:GO,4,Attacker,90,Leader
+P087,Jack Hill,jack.hill87@example.com,Chess,9,Supporter,48,Thinker
+P088,Leo Blake,leo.blake88@example.com,CS:GO,1,Strategist,10,Balanced
+P089,Logan Cross,logan.cross89@example.com,Chess,4,Strategist,66,Balanced
+P090,Jack Cole,jack.cole90@example.com,DOTA 2,3,Defender,25,Balanced
+P091,Christopher Holt,christopher.holt91@example.com,Valorant,7,Strategist,96,Leader
+P092,Logan Ray,logan.ray92@example.com,Chess,1,Supporter,43,Leader
+P093,Noah Cole,noah.cole93@example.com,FIFA,3,Defender,86,Leader
+P094,Eli Cross,eli.cross94@example.com,Valorant,7,Strategist,78,Leader
+P095,Carter Vance,carter.vance95@example.com,Chess,4,Supporter,41,Thinker
+P096,Liam Vance,liam.vance96@example.com,Valorant,4,Defender,80,Balanced
+P097,Owen Hill,owen.hill97@example.com,DOTA 2,10,Attacker,9,Balanced
+P098,Oliver Yates,oliver.yates98@example.com,Chess,9,Defender,12,Leader
+P099,Nathan Reed,nathan.reed99@example.com,CS:GO,5,Attacker,77,Thinker
+P100,Henry King,henry.king100@example.com,DOTA 2,2,Defender,45,Leader
+P101,Jacob Holt,jacob.holt101@example.com,CS:GO,1,Defender,55,Thinker
+P102,Carter Vance,carter.vance102@example.com,CS:GO,2,Supporter,95,Balanced
+P103,David Yates,david.yates103@example.com,Valorant,4,Coordinator,5,Thinker
+P104,Andrew Parks,andrew.parks104@example.com,CS:GO,6,Strategist,31,Balanced
+P105,Alexander Hart,alexander.hart105@example.com,FIFA,9,Attacker,46,Balanced
+P106,Samuel Hayes,samuel.hayes106@example.com,CS:GO,1,Coordinator,6,Leader
+P107,Grayson Hill,grayson.hill107@example.com,CS:GO,6,Defender,75,Thinker
+P108,Leo West,leo.west108@example.com,FIFA,1,Defender,88,Thinker
+P109,Isaac Brooks,isaac.brooks109@example.com,Chess,1,Supporter,6,Leader
+P110,Jacob Gray,jacob.gray110@example.com,Valorant,10,Strategist,79,Balanced
+P111,James Price,james.price111@example.com,CS:GO,2,Attacker,43,Balanced
+P112,Carter Blake,carter.blake112@example.com,Chess,2,Attacker,9,Balanced
+P113,Owen King,owen.king113@example.com,FIFA,3,Strategist,72,Thinker
+P114,Alexander Brooks,alexander.brooks114@example.com,Valorant,6,Strategist,27,Leader
+P115,Lucas Wolfe,lucas.wolfe115@example.com,Chess,4,Defender,57,Balanced
+P116,Ryan Ford,ryan.ford116@example.com,Valorant,3,Supporter,49,Thinker
+P117,Samuel Hill,samuel.hill117@example.com,Chess,5,Attacker,44,Thinker
+P118,Jack Ray,jack.ray118@example.com,Valorant,2,Supporter,89,Thinker
+P119,David Cole,david.cole119@example.com,CS:GO,3,Attacker,82,Balanced
+P120,Ryan Ford,ryan.ford120@example.com,Valorant,3,Strategist,49,Balanced
+P121,Liam Cole,liam.cole121@example.com,Valorant,3,Strategist,81,Thinker
+P122,Alexander Hill,alexander.hill122@example.com,DOTA 2,7,Attacker,19,Thinker
+P123,Caleb King,caleb.king123@example.com,Valorant,3,Strategist,84,Leader
+P124,Jacob Cruz,jacob.cruz124@example.com,FIFA,2,Supporter,97,Balanced
+P125,Wyatt Wade,wyatt.wade125@example.com,CS:GO,8,Coordinator,19,Thinker
+P126,David Price,david.price126@example.com,DOTA 2,6,Attacker,62,Thinker
+P127,Oliver Reed,oliver.reed127@example.com,DOTA 2,3,Defender,47,Leader
+P128,Evan Yates,evan.yates128@example.com,CS:GO,10,Coordinator,12,Balanced
+P129,Liam Dale,liam.dale129@example.com,Valorant,7,Supporter,83,Thinker
+P130,James King,james.king130@example.com,Chess,2,Strategist,15,Thinker
+P131,Leo Dale,leo.dale131@example.com,CS:GO,1,Supporter,43,Leader
+P132,Leo Ray,leo.ray132@example.com,CS:GO,4,Supporter,31,Leader
+P133,Luke West,luke.west133@example.com,Chess,9,Defender,8,Leader
+P134,Leo Cole,leo.cole134@example.com,DOTA 2,1,Defender,92,Balanced
+P135,Aiden Blake,aiden.blake135@example.com,Chess,8,Coordinator,53,Leader
+P136,Noah Price,noah.price136@example.com,Valorant,10,Defender,20,Leader
+P137,David Ray,david.ray137@example.com,CS:GO,6,Defender,25,Leader
+P138,Ryan Lane,ryan.lane138@example.com,Chess,10,Attacker,37,Balanced
+P139,Wyatt Blake,wyatt.blake139@example.com,CS:GO,6,Attacker,87,Balanced
+P140,Julian Rhodes,julian.rhodes140@example.com,Chess,10,Strategist,75,Balanced
+P141,Nathan Rhodes,nathan.rhodes141@example.com,Chess,6,Strategist,35,Balanced
+P142,Isaac Stone,isaac.stone142@example.com,Chess,5,Supporter,92,Thinker
+P143,Julian Gray,julian.gray143@example.com,DOTA 2,9,Supporter,14,Balanced
+P144,Oliver Vance,oliver.vance144@example.com,DOTA 2,2,Coordinator,27,Thinker
+P145,Grayson Ford,grayson.ford145@example.com,FIFA,1,Supporter,70,Thinker
+P146,Luke Fox,luke.fox146@example.com,Valorant,9,Supporter,99,Thinker
+P147,Jacob Parks,jacob.parks147@example.com,Chess,7,Supporter,31,Leader
+P148,Lucas Cross,lucas.cross148@example.com,FIFA,1,Strategist,9,Balanced
+P149,Logan Blake,logan.blake149@example.com,Valorant,5,Strategist,8,Balanced
+P150,Henry Hill,henry.hill150@example.com,Valorant,9,Supporter,67,Thinker
+P151,Grayson Holt,grayson.holt151@example.com,CS:GO,3,Attacker,68,Balanced
+P152,Liam Parks,liam.parks152@example.com,Chess,5,Supporter,67,Leader
+P153,Eli Holt,eli.holt153@example.com,FIFA,10,Attacker,62,Leader
+P154,Julian Ford,julian.ford154@example.com,FIFA,1,Defender,46,Balanced
+P155,Logan Yates,logan.yates155@example.com,CS:GO,3,Attacker,97,Balanced
+P156,Jacob Shaw,jacob.shaw156@example.com,Valorant,8,Strategist,72,Thinker
+P157,Andrew Hart,andrew.hart157@example.com,DOTA 2,7,Strategist,82,Leader
+P158,Oliver Ray,oliver.ray158@example.com,FIFA,3,Defender,19,Leader
+P159,Evan Blake,evan.blake159@example.com,CS:GO,10,Strategist,10,Balanced
+P160,Oliver Brooks,oliver.brooks160@example.com,Chess,9,Defender,35,Leader
+P161,Grayson Cross,grayson.cross161@example.com,Valorant,10,Coordinator,38,Thinker
+P162,James Brooks,james.brooks162@example.com,CS:GO,10,Defender,67,Balanced
+P163,Lucas Cole,lucas.cole163@example.com,DOTA 2,7,Supporter,23,Leader
+P164,Henry Yates,henry.yates164@example.com,CS:GO,8,Supporter,23,Leader
+P165,Andrew West,andrew.west165@example.com,CS:GO,10,Supporter,50,Thinker
+P166,Aiden Knox,aiden.knox166@example.com,FIFA,10,Coordinator,16,Balanced
+P167,Logan Rhodes,logan.rhodes167@example.com,Chess,5,Coordinator,69,Thinker
+P168,Leo Blake,leo.blake168@example.com,FIFA,5,Coordinator,61,Balanced
+P169,Wyatt Frost,wyatt.frost169@example.com,DOTA 2,3,Attacker,38,Leader
+P170,Ryan Yates,ryan.yates170@example.com,DOTA 2,7,Defender,23,Thinker
+P171,Daniel Shaw,daniel.shaw171@example.com,CS:GO,7,Coordinator,56,Balanced
+P172,Daniel West,daniel.west172@example.com,DOTA 2,6,Defender,24,Thinker
+P173,Oliver Holt,oliver.holt173@example.com,Chess,10,Attacker,31,Thinker
+P174,Isaac Cross,isaac.cross174@example.com,Valorant,2,Coordinator,14,Balanced
+P175,Eli Fox,eli.fox175@example.com,Valorant,4,Defender,81,Thinker
+P176,Caleb Hayes,caleb.hayes176@example.com,Chess,8,Strategist,65,Leader
+P177,Samuel Yates,samuel.yates177@example.com,DOTA 2,5,Coordinator,49,Leader
+P178,Wyatt Reed,wyatt.reed178@example.com,Valorant,1,Supporter,36,Thinker
+P179,Alexander Fox,alexander.fox179@example.com,CS:GO,7,Supporter,66,Thinker
+P180,Noah Hayes,noah.hayes180@example.com,Valorant,9,Defender,20,Balanced
+P181,Julian Stone,julian.stone181@example.com,Chess,5,Coordinator,56,Leader
+P182,Jack Hayes,jack.hayes182@example.com,Chess,9,Supporter,86,Leader
+P183,Leo Shaw,leo.shaw183@example.com,CS:GO,8,Coordinator,100,Balanced
+P184,Grayson Hill,grayson.hill184@example.com,DOTA 2,5,Defender,16,Balanced
+P185,Noah Shaw,noah.shaw185@example.com,Valorant,9,Supporter,56,Balanced
+P186,Owen Brooks,owen.brooks186@example.com,Chess,3,Supporter,46,Thinker
+P187,Eli Gray,eli.gray187@example.com,CS:GO,10,Defender,84,Balanced
+P188,Daniel Dale,daniel.dale188@example.com,Valorant,9,Attacker,92,Leader
+P189,Caleb Ray,caleb.ray189@example.com,DOTA 2,2,Attacker,32,Balanced
+P190,Noah Stone,noah.stone190@example.com,CS:GO,1,Coordinator,41,Thinker
+P191,Daniel Fox,daniel.fox191@example.com,Valorant,4,Attacker,22,Leader
+P192,Aiden Ford,aiden.ford192@example.com,Chess,6,Coordinator,23,Balanced
+P193,Ryan Yates,ryan.yates193@example.com,DOTA 2,10,Supporter,24,Balanced
+P194,Wyatt Hayes,wyatt.hayes194@example.com,Chess,7,Coordinator,19,Leader
+P195,Daniel Cross,daniel.cross195@example.com,Chess,9,Supporter,88,Balanced
+P196,Samuel Cole,samuel.cole196@example.com,Valorant,2,Coordinator,26,Thinker
+P197,Alexander Rhodes,alexander.rhodes197@example.com,DOTA 2,2,Attacker,49,Leader
+P198,Caleb West,caleb.west198@example.com,FIFA,10,Coordinator,77,Balanced
+P199,Wyatt Shaw,wyatt.shaw199@example.com,CS:GO,8,Strategist,47,Balanced
+P200,Andrew Hill,andrew.hill200@example.com,Chess,9,Attacker,56,Balanced
+P201,Ryan Hayes,ryan.hayes201@example.com,FIFA,10,Supporter,54,Thinker
+P202,Evan King,evan.king202@example.com,Valorant,9,Supporter,87,Thinker
+P203,Mason Cole,mason.cole203@example.com,FIFA,7,Strategist,23,Balanced
+P204,Alexander Cross,alexander.cross204@example.com,CS:GO,4,Coordinator,62,Balanced
+P205,Nathan Shaw,nathan.shaw205@example.com,Valorant,2,Supporter,50,Thinker
+P206,Owen Stone,owen.stone206@example.com,Valorant,4,Attacker,31,Leader
+P207,Aiden Ford,aiden.ford207@example.com,Valorant,5,Defender,89,Balanced
+P208,Jack Vance,jack.vance208@example.com,Chess,5,Strategist,47,Leader
+P209,Lucas Cruz,lucas.cruz209@example.com,DOTA 2,10,Defender,16,Leader
+P210,Aiden Cole,aiden.cole210@example.com,FIFA,1,Strategist,31,Balanced
+P211,David Vance,david.vance211@example.com,DOTA 2,7,Attacker,77,Leader
+P212,Oliver Parks,oliver.parks212@example.com,DOTA 2,4,Defender,46,Leader
+P213,Oliver Reed,oliver.reed213@example.com,DOTA 2,10,Supporter,16,Leader
+P214,Mason Lane,mason.lane214@example.com,DOTA 2,5,Coordinator,13,Leader
+P215,Samuel Vance,samuel.vance215@example.com,FIFA,9,Coordinator,85,Balanced
+P216,Alexander Yates,alexander.yates216@example.com,Chess,4,Defender,6,Leader
+P217,Alexander Blake,alexander.blake217@example.com,FIFA,1,Supporter,20,Thinker
+P218,Julian Fox,julian.fox218@example.com,Chess,1,Attacker,36,Thinker
+P219,Logan Knox,logan.knox219@example.com,Chess,4,Strategist,46,Thinker
+P220,Luke Yates,luke.yates220@example.com,FIFA,3,Coordinator,82,Thinker
+P221,Noah King,noah.king221@example.com,FIFA,2,Strategist,31,Thinker
+P222,Samuel Yates,samuel.yates222@example.com,CS:GO,7,Attacker,39,Balanced
+P223,David Dale,david.dale223@example.com,FIFA,10,Attacker,92,Leader
+P224,Lucas Knox,lucas.knox224@example.com,DOTA 2,10,Coordinator,16,Leader
+P225,Jacob Reed,jacob.reed225@example.com,DOTA 2,9,Supporter,37,Balanced
+P226,Ryan Hale,ryan.hale226@example.com,DOTA 2,9,Strategist,76,Balanced
+P227,Noah Lane,noah.lane227@example.com,FIFA,9,Attacker,40,Thinker
+P228,Alexander Lane,alexander.lane228@example.com,Chess,5,Strategist,12,Leader
+P229,Luke Lane,luke.lane229@example.com,CS:GO,4,Coordinator,58,Balanced
+P230,Andrew Brooks,andrew.brooks230@example.com,Valorant,4,Attacker,42,Leader
+P231,Christopher Reed,christopher.reed231@example.com,CS:GO,2,Supporter,72,Leader
+P232,Samuel Vance,samuel.vance232@example.com,DOTA 2,7,Supporter,35,Balanced
+P233,Leo Dale,leo.dale233@example.com,FIFA,9,Coordinator,62,Thinker
+P234,James Hill,james.hill234@example.com,Valorant,7,Strategist,89,Balanced
+P235,Daniel Ford,daniel.ford235@example.com,CS:GO,7,Defender,96,Leader
+P236,Nathan Yates,nathan.yates236@example.com,Chess,7,Attacker,61,Balanced
+P237,Liam Cross,liam.cross237@example.com,DOTA 2,5,Coordinator,6,Thinker
+P238,Andrew Cruz,andrew.cruz238@example.com,CS:GO,4,Coordinator,26,Leader
+P239,Caleb Yates,caleb.yates239@example.com,FIFA,1,Attacker,29,Balanced
+P240,Liam Ford,liam.ford240@example.com,Valorant,4,Coordinator,75,Leader
+P241,Isaac Hill,isaac.hill241@example.com,DOTA 2,3,Defender,32,Thinker
+P242,Jack Dale,jack.dale242@example.com,Chess,8,Supporter,12,Balanced
+P243,Wyatt Lane,wyatt.lane243@example.com,Chess,10,Strategist,35,Leader
+P244,Eli Cruz,eli.cruz244@example.com,DOTA 2,3,Defender,77,Leader
+P245,Eli Price,eli.price245@example.com,FIFA,4,Defender,88,Thinker
+P246,Andrew Frost,andrew.frost246@example.com,DOTA 2,2,Strategist,22,Leader
+P247,Eli Ray,eli.ray247@example.com,FIFA,6,Strategist,89,Balanced
+P248,Mason Ray,mason.ray248@example.com,CS:GO,3,Supporter,26,Thinker
+P249,Samuel Yates,samuel.yates249@example.com,Chess,2,Attacker,33,Thinker
+P250,Evan Hart,evan.hart250@example.com,CS:GO,6,Supporter,58,Thinker
+P251,Christopher Brooks,christopher.brooks251@example.com,Chess,4,Attacker,94,Leader
+P252,Samuel Vance,samuel.vance252@example.com,CS:GO,10,Attacker,3,Leader
+P253,Eli Stone,eli.stone253@example.com,Valorant,10,Supporter,11,Thinker
+P254,Christopher Dale,christopher.dale254@example.com,DOTA 2,10,Coordinator,45,Balanced
+P255,Wyatt Parks,wyatt.parks255@example.com,DOTA 2,1,Coordinator,5,Balanced
+P256,Alexander King,alexander.king256@example.com,FIFA,1,Supporter,11,Thinker
+P257,Wyatt West,wyatt.west257@example.com,Valorant,2,Attacker,84,Leader
+P258,Noah Cruz,noah.cruz258@example.com,DOTA 2,9,Defender,62,Thinker
+P259,Liam Dale,liam.dale259@example.com,CS:GO,10,Attacker,12,Thinker
+P260,Noah Vance,noah.vance260@example.com,DOTA 2,7,Strategist,71,Thinker
+P261,Liam King,liam.king261@example.com,Valorant,2,Coordinator,20,Thinker
+P262,Lucas Hart,lucas.hart262@example.com,Valorant,7,Attacker,49,Thinker
+P263,Eli Cruz,eli.cruz263@example.com,FIFA,1,Coordinator,66,Balanced
+P264,Grayson Stone,grayson.stone264@example.com,Valorant,9,Supporter,23,Leader
+P265,Andrew Parks,andrew.parks265@example.com,Chess,6,Defender,88,Leader
+P266,Julian Gray,julian.gray266@example.com,Chess,5,Supporter,78,Leader
+P267,David Lane,david.lane267@example.com,DOTA 2,4,Coordinator,3,Balanced
+P268,Wyatt Price,wyatt.price268@example.com,FIFA,10,Strategist,24,Leader
+P269,Jack Price,jack.price269@example.com,DOTA 2,7,Defender,75,Balanced
+P270,Andrew Holt,andrew.holt270@example.com,Chess,2,Supporter,29,Balanced
+P271,Wyatt Frost,wyatt.frost271@example.com,Valorant,10,Defender,70,Balanced
+P272,Aiden Dale,aiden.dale272@example.com,Valorant,7,Coordinator,10,Thinker
+P273,Jacob Hart,jacob.hart273@example.com,FIFA,6,Strategist,51,Thinker
+P274,Daniel Shaw,daniel.shaw274@example.com,FIFA,6,Defender,91,Leader
+P275,Carter West,carter.west275@example.com,CS:GO,5,Defender,14,Leader
+P276,James Fox,james.fox276@example.com,CS:GO,6,Strategist,46,Thinker
+P277,Owen Ray,owen.ray277@example.com,FIFA,9,Coordinator,10,Balanced
+P278,Noah Frost,noah.frost278@example.com,FIFA,9,Defender,68,Thinker
+P279,Aiden Ford,aiden.ford279@example.com,CS:GO,7,Strategist,72,Balanced
+P280,Julian Parks,julian.parks280@example.com,Valorant,3,Strategist,84,Leader
+P281,Alexander Cole,alexander.cole281@example.com,CS:GO,9,Coordinator,56,Leader
+P282,Daniel King,daniel.king282@example.com,DOTA 2,3,Defender,95,Thinker
+P283,Oliver Hale,oliver.hale283@example.com,Chess,9,Attacker,66,Thinker
+P284,Carter Gray,carter.gray284@example.com,Chess,4,Defender,44,Leader
+P285,David Fox,david.fox285@example.com,DOTA 2,3,Coordinator,76,Balanced
+P286,Carter King,carter.king286@example.com,Chess,7,Defender,62,Thinker
+P287,Logan Stone,logan.stone287@example.com,CS:GO,8,Supporter,11,Balanced
+P288,Alexander Price,alexander.price288@example.com,Valorant,7,Strategist,63,Thinker
+P289,Jack Hale,jack.hale289@example.com,DOTA 2,9,Strategist,24,Thinker
+P290,Samuel Stone,samuel.stone290@example.com,DOTA 2,4,Supporter,63,Leader
+P291,Isaac Frost,isaac.frost291@example.com,CS:GO,10,Attacker,9,Leader
+P292,Mason Price,mason.price292@example.com,CS:GO,4,Attacker,65,Balanced
+P293,Oliver Vance,oliver.vance293@example.com,Chess,9,Defender,28,Thinker
+P294,Julian Cross,julian.cross294@example.com,FIFA,7,Coordinator,69,Leader
+P295,Jacob Reed,jacob.reed295@example.com,FIFA,8,Supporter,79,Thinker
+P296,Henry Fox,henry.fox296@example.com,Valorant,8,Defender,34,Thinker
+P297,Caleb Ford,caleb.ford297@example.com,FIFA,2,Strategist,41,Balanced
+P298,Isaac Wade,isaac.wade298@example.com,Valorant,10,Supporter,64,Leader
+P299,Noah Cole,noah.cole299@example.com,DOTA 2,10,Supporter,13,Leader
+P300,Jacob Gray,jacob.gray300@example.com,Valorant,2,Attacker,81,Balanced
+P301,Daniel Fox,daniel.fox301@example.com,Chess,8,Coordinator,31,Balanced
+P302,Carter Hayes,carter.hayes302@example.com,CS:GO,5,Defender,96,Thinker
+P303,Leo Hale,leo.hale303@example.com,DOTA 2,3,Supporter,42,Balanced
+P304,Andrew Blake,andrew.blake304@example.com,Valorant,8,Coordinator,11,Leader
+P305,Eli Fox,eli.fox305@example.com,FIFA,1,Coordinator,42,Balanced
+P306,James Wade,james.wade306@example.com,CS:GO,6,Coordinator,34,Thinker
+P307,Owen Wolfe,owen.wolfe307@example.com,FIFA,8,Defender,31,Leader
+P308,Henry Vance,henry.vance308@example.com,DOTA 2,10,Defender,17,Balanced
+P309,Henry Knox,henry.knox309@example.com,DOTA 2,9,Defender,35,Thinker
+P310,Leo Fox,leo.fox310@example.com,DOTA 2,9,Defender,70,Leader
+P311,Ryan Cole,ryan.cole311@example.com,Chess,3,Coordinator,77,Balanced
+P312,Logan Gray,logan.gray312@example.com,Valorant,10,Strategist,30,Balanced
+P313,Jacob Dale,jacob.dale313@example.com,Valorant,10,Supporter,45,Balanced
+P314,Nathan Blake,nathan.blake314@example.com,Valorant,8,Attacker,71,Thinker
+P315,Liam Hayes,liam.hayes315@example.com,CS:GO,5,Strategist,5,Balanced
+P316,Grayson Lane,grayson.lane316@example.com,CS:GO,9,Supporter,14,Leader
+P317,Caleb Holt,caleb.holt317@example.com,FIFA,6,Defender,96,Thinker
+P318,Alexander Hale,alexander.hale318@example.com,Valorant,4,Supporter,66,Thinker
+P319,James Dale,james.dale319@example.com,Valorant,4,Strategist,97,Leader
+P320,Logan Cole,logan.cole320@example.com,FIFA,9,Attacker,71,Leader
+P321,Evan Rhodes,evan.rhodes321@example.com,FIFA,2,Supporter,9,Balanced
+P322,David Hart,david.hart322@example.com,FIFA,8,Supporter,83,Thinker
+P323,Wyatt Wade,wyatt.wade323@example.com,Chess,8,Supporter,5,Leader
+P324,David Lane,david.lane324@example.com,CS:GO,10,Coordinator,67,Thinker
+P325,Julian Holt,julian.holt325@example.com,Valorant,7,Supporter,80,Balanced
+P326,Andrew Vance,andrew.vance326@example.com,DOTA 2,3,Defender,25,Thinker
+P327,Jack Hale,jack.hale327@example.com,FIFA,10,Attacker,70,Leader
+P328,Liam Yates,liam.yates328@example.com,FIFA,4,Attacker,77,Thinker
+P329,Alexander Ford,alexander.ford329@example.com,CS:GO,7,Attacker,58,Balanced
+P330,Evan Parks,evan.parks330@example.com,DOTA 2,5,Defender,62,Balanced
+P331,Nathan Rhodes,nathan.rhodes331@example.com,FIFA,10,Coordinator,50,Thinker
+P332,Nathan Yates,nathan.yates332@example.com,FIFA,1,Supporter,54,Leader
+P333,Julian Knox,julian.knox333@example.com,DOTA 2,10,Attacker,19,Balanced
+P334,Aiden Hart,aiden.hart334@example.com,Chess,3,Attacker,26,Leader
+P335,Julian Hart,julian.hart335@example.com,Valorant,1,Supporter,47,Balanced
+P336,Andrew Dale,andrew.dale336@example.com,DOTA 2,10,Coordinator,91,Balanced
+P337,Caleb Knox,caleb.knox337@example.com,Chess,5,Attacker,16,Balanced
+P338,Christopher Holt,christopher.holt338@example.com,Chess,2,Coordinator,69,Thinker
+P339,Jacob Frost,jacob.frost339@example.com,FIFA,3,Coordinator,72,Leader
+P340,Owen Frost,owen.frost340@example.com,FIFA,8,Supporter,37,Balanced
+P341,Luke Price,luke.price341@example.com,DOTA 2,8,Supporter,70,Thinker
+P342,Ryan Hill,ryan.hill342@example.com,CS:GO,6,Coordinator,31,Balanced
+P343,Noah Gray,noah.gray343@example.com,Valorant,6,Supporter,33,Leader
+P344,Jacob Ray,jacob.ray344@example.com,Valorant,1,Defender,87,Thinker
+P345,Wyatt West,wyatt.west345@example.com,Chess,2,Coordinator,6,Balanced
+P346,Jacob Parks,jacob.parks346@example.com,Valorant,4,Attacker,79,Leader
+P347,Mason Reed,mason.reed347@example.com,CS:GO,8,Strategist,21,Leader
+P348,Ryan Stone,ryan.stone348@example.com,CS:GO,6,Strategist,56,Leader
+P349,Caleb Dale,caleb.dale349@example.com,Valorant,6,Attacker,69,Balanced
+P350,Aiden Fox,aiden.fox350@example.com,DOTA 2,8,Strategist,70,Leader
+P351,David King,david.king351@example.com,FIFA,4,Coordinator,62,Thinker
+P352,Alexander Hill,alexander.hill352@example.com,Valorant,2,Defender,100,Thinker
+P353,Lucas Dale,lucas.dale353@example.com,Valorant,9,Supporter,33,Balanced
+P354,Owen Hayes,owen.hayes354@example.com,DOTA 2,2,Supporter,28,Balanced
+P355,James Fox,james.fox355@example.com,DOTA 2,7,Coordinator,79,Balanced
+P356,Carter King,carter.king356@example.com,Valorant,3,Supporter,56,Balanced
+P357,Carter Wade,carter.wade357@example.com,FIFA,6,Strategist,15,Thinker
+P358,Ryan Blake,ryan.blake358@example.com,CS:GO,6,Defender,4,Balanced
+P359,Owen Ray,owen.ray359@example.com,CS:GO,10,Supporter,83,Leader
+P360,Henry King,henry.king360@example.com,CS:GO,1,Coordinator,35,Thinker
+P361,Daniel Gray,daniel.gray361@example.com,FIFA,4,Supporter,55,Thinker
+P362,Carter Parks,carter.parks362@example.com,FIFA,2,Attacker,53,Balanced
+P363,Noah Parks,noah.parks363@example.com,Chess,9,Attacker,56,Thinker
+P364,David Vance,david.vance364@example.com,Chess,6,Strategist,99,Balanced
+P365,Owen Cole,owen.cole365@example.com,Valorant,4,Coordinator,84,Leader
+P366,Liam Price,liam.price366@example.com,FIFA,5,Coordinator,28,Balanced
+P367,Nathan Wolfe,nathan.wolfe367@example.com,FIFA,8,Supporter,41,Leader
+P368,Henry Shaw,henry.shaw368@example.com,FIFA,5,Defender,8,Leader
+P369,Noah Vance,noah.vance369@example.com,Chess,2,Strategist,49,Balanced
+P370,Andrew Hale,andrew.hale370@example.com,Valorant,7,Defender,97,Thinker
+P371,Jacob Yates,jacob.yates371@example.com,Chess,8,Coordinator,43,Balanced
+P372,David Price,david.price372@example.com,DOTA 2,1,Strategist,70,Leader
+P373,Liam Shaw,liam.shaw373@example.com,DOTA 2,5,Strategist,79,Thinker
+P374,Henry Brooks,henry.brooks374@example.com,CS:GO,7,Supporter,16,Thinker
+P375,Luke Cruz,luke.cruz375@example.com,CS:GO,1,Strategist,18,Thinker
+P376,Noah Dale,noah.dale376@example.com,Valorant,2,Defender,15,Balanced
+P377,Jacob Wade,jacob.wade377@example.com,Valorant,1,Defender,5,Balanced
+P378,Ryan Blake,ryan.blake378@example.com,FIFA,3,Coordinator,62,Balanced
+P379,Julian Cross,julian.cross379@example.com,DOTA 2,9,Supporter,47,Leader
+P380,Ryan Wade,ryan.wade380@example.com,Chess,7,Defender,69,Leader
+P381,Grayson Reed,grayson.reed381@example.com,Chess,2,Supporter,24,Balanced
+P382,Owen Shaw,owen.shaw382@example.com,CS:GO,10,Attacker,84,Balanced
+P383,Grayson Fox,grayson.fox383@example.com,DOTA 2,8,Coordinator,38,Balanced
+P384,David Frost,david.frost384@example.com,Chess,2,Strategist,71,Balanced
+P385,Mason King,mason.king385@example.com,Chess,3,Strategist,76,Balanced
+P386,Wyatt Reed,wyatt.reed386@example.com,DOTA 2,4,Defender,73,Thinker
+P387,Eli Shaw,eli.shaw387@example.com,Chess,6,Defender,64,Leader
+P388,Mason Cole,mason.cole388@example.com,FIFA,7,Coordinator,90,Balanced
+P389,Lucas Price,lucas.price389@example.com,DOTA 2,7,Supporter,62,Thinker
+P390,Samuel King,samuel.king390@example.com,Chess,7,Defender,78,Balanced
+P391,Carter Ray,carter.ray391@example.com,Chess,7,Coordinator,38,Thinker
+P392,Nathan Hart,nathan.hart392@example.com,CS:GO,4,Supporter,98,Leader
+P393,Andrew Vance,andrew.vance393@example.com,CS:GO,7,Strategist,43,Balanced
+P394,Owen Stone,owen.stone394@example.com,CS:GO,8,Supporter,95,Leader
+P395,Jack Cross,jack.cross395@example.com,DOTA 2,10,Defender,11,Thinker
+P396,Isaac Price,isaac.price396@example.com,Chess,2,Attacker,79,Leader
+P397,Oliver Vance,oliver.vance397@example.com,Valorant,7,Supporter,86,Balanced
+P398,Jack Holt,jack.holt398@example.com,DOTA 2,5,Attacker,90,Balanced
+P399,James Ford,james.ford399@example.com,FIFA,1,Attacker,30,Leader
+P400,Julian Hayes,julian.hayes400@example.com,FIFA,6,Attacker,20,Balanced
+P401,David Stone,david.stone401@example.com,DOTA 2,9,Strategist,4,Balanced
+P402,Caleb Stone,caleb.stone402@example.com,FIFA,8,Supporter,99,Leader
+P403,Jack Hale,jack.hale403@example.com,CS:GO,1,Attacker,83,Thinker
+P404,Leo Holt,leo.holt404@example.com,DOTA 2,9,Defender,67,Leader
+P405,Jacob Dale,jacob.dale405@example.com,CS:GO,5,Coordinator,55,Thinker
+P406,Noah Wolfe,noah.wolfe406@example.com,FIFA,4,Coordinator,72,Balanced
+P407,Ryan Dale,ryan.dale407@example.com,DOTA 2,6,Defender,27,Balanced
+P408,Carter Vance,carter.vance408@example.com,Chess,6,Attacker,60,Leader
+P409,Luke Hart,luke.hart409@example.com,DOTA 2,10,Coordinator,12,Thinker
+P410,Nathan West,nathan.west410@example.com,FIFA,6,Supporter,53,Thinker
+P411,Isaac Wolfe,isaac.wolfe411@example.com,DOTA 2,2,Coordinator,77,Leader
+P412,Liam West,liam.west412@example.com,Chess,4,Attacker,41,Thinker
+P413,Wyatt Vance,wyatt.vance413@example.com,CS:GO,7,Supporter,39,Balanced
+P414,James Gray,james.gray414@example.com,Valorant,1,Strategist,72,Thinker
+P415,Logan Hayes,logan.hayes415@example.com,DOTA 2,7,Strategist,37,Balanced
+P416,Luke Brooks,luke.brooks416@example.com,DOTA 2,3,Strategist,28,Thinker
+P417,Grayson Vance,grayson.vance417@example.com,FIFA,4,Attacker,24,Balanced
+P418,Jack Ray,jack.ray418@example.com,Chess,3,Supporter,28,Leader
+P419,Nathan Cruz,nathan.cruz419@example.com,Valorant,4,Strategist,96,Balanced
+P420,Aiden Lane,aiden.lane420@example.com,DOTA 2,9,Defender,26,Leader
+P421,Owen Brooks,owen.brooks421@example.com,Valorant,10,Defender,29,Thinker
+P422,Logan Wade,logan.wade422@example.com,CS:GO,2,Strategist,4,Thinker
+P423,Logan Stone,logan.stone423@example.com,FIFA,6,Strategist,1,Balanced
+P424,Henry Ford,henry.ford424@example.com,Chess,3,Attacker,23,Balanced
+P425,Liam Holt,liam.holt425@example.com,Chess,5,Supporter,30,Leader
+P426,Luke Ray,luke.ray426@example.com,FIFA,4,Strategist,21,Balanced
+P427,Alexander Cole,alexander.cole427@example.com,FIFA,5,Defender,38,Leader
+P428,Mason Hill,mason.hill428@example.com,CS:GO,2,Defender,19,Leader
+P429,Alexander Knox,alexander.knox429@example.com,DOTA 2,5,Supporter,74,Balanced
+P430,Ryan Brooks,ryan.brooks430@example.com,CS:GO,6,Strategist,51,Balanced
+P431,Wyatt Rhodes,wyatt.rhodes431@example.com,FIFA,4,Defender,63,Balanced
+P432,Grayson Ray,grayson.ray432@example.com,CS:GO,10,Coordinator,12,Leader
+P433,Jack Price,jack.price433@example.com,DOTA 2,10,Strategist,60,Leader
+P434,Jack Gray,jack.gray434@example.com,Valorant,10,Coordinator,68,Balanced
+P435,Wyatt Reed,wyatt.reed435@example.com,DOTA 2,9,Coordinator,97,Thinker
+P436,Grayson Blake,grayson.blake436@example.com,FIFA,6,Supporter,87,Leader
+P437,Jack Knox,jack.knox437@example.com,FIFA,2,Supporter,21,Thinker
+P438,James King,james.king438@example.com,FIFA,8,Attacker,11,Thinker
+P439,Andrew Stone,andrew.stone439@example.com,CS:GO,2,Attacker,79,Thinker
+P440,Liam Hill,liam.hill440@example.com,CS:GO,1,Supporter,20,Balanced
+P441,Ryan Reed,ryan.reed441@example.com,CS:GO,9,Defender,77,Balanced
+P442,Henry Frost,henry.frost442@example.com,FIFA,2,Coordinator,81,Thinker
+P443,Daniel Hill,daniel.hill443@example.com,Chess,4,Strategist,42,Balanced
+P444,Caleb Lane,caleb.lane444@example.com,Chess,8,Strategist,31,Thinker
+P445,Luke Price,luke.price445@example.com,CS:GO,5,Coordinator,73,Balanced
+P446,Caleb Dale,caleb.dale446@example.com,CS:GO,5,Defender,5,Thinker
+P447,Ryan Stone,ryan.stone447@example.com,DOTA 2,3,Supporter,28,Leader
+P448,Eli Dale,eli.dale448@example.com,Valorant,9,Coordinator,37,Balanced
+P449,Jacob Cole,jacob.cole449@example.com,CS:GO,8,Defender,77,Balanced
+P450,Leo Price,leo.price450@example.com,CS:GO,2,Strategist,66,Balanced
+P451,Lucas Brooks,lucas.brooks451@example.com,CS:GO,6,Attacker,52,Thinker
+P452,Eli Cole,eli.cole452@example.com,DOTA 2,5,Coordinator,73,Leader
+P453,Eli West,eli.west453@example.com,FIFA,2,Strategist,71,Balanced
+P454,Wyatt Yates,wyatt.yates454@example.com,CS:GO,9,Attacker,10,Balanced
+P455,Jacob Stone,jacob.stone455@example.com,Valorant,4,Strategist,26,Leader
+P456,Logan Lane,logan.lane456@example.com,DOTA 2,7,Supporter,6,Leader
+P457,Lucas Ray,lucas.ray457@example.com,Chess,5,Attacker,9,Balanced
+P458,Jack Dale,jack.dale458@example.com,FIFA,2,Supporter,5,Balanced
+P459,Evan Wolfe,evan.wolfe459@example.com,CS:GO,4,Strategist,71,Balanced
+P460,David Hill,david.hill460@example.com,Chess,7,Attacker,22,Balanced
+P461,Evan King,evan.king461@example.com,FIFA,3,Supporter,89,Leader
+P462,Carter Holt,carter.holt462@example.com,FIFA,9,Defender,18,Balanced
+P463,Wyatt Stone,wyatt.stone463@example.com,FIFA,10,Supporter,81,Leader
+P464,Owen Lane,owen.lane464@example.com,DOTA 2,1,Supporter,12,Balanced
+P465,Evan Cruz,evan.cruz465@example.com,Chess,9,Supporter,44,Balanced
+P466,David Yates,david.yates466@example.com,FIFA,3,Defender,22,Thinker
+P467,Oliver West,oliver.west467@example.com,FIFA,9,Strategist,3,Thinker
+P468,Caleb Rhodes,caleb.rhodes468@example.com,FIFA,10,Supporter,45,Thinker
+P469,Luke Shaw,luke.shaw469@example.com,Valorant,6,Strategist,25,Leader
+P470,Ryan Dale,ryan.dale470@example.com,Chess,8,Attacker,30,Leader
+P471,Carter Hart,carter.hart471@example.com,Chess,2,Defender,66,Balanced
+P472,Samuel Brooks,samuel.brooks472@example.com,CS:GO,7,Attacker,15,Balanced
+P473,Noah Knox,noah.knox473@example.com,CS:GO,4,Coordinator,3,Balanced
+P474,Isaac Cross,isaac.cross474@example.com,FIFA,3,Attacker,11,Thinker
+P475,Lucas Hill,lucas.hill475@example.com,Valorant,2,Attacker,66,Thinker
+P476,Jacob Wolfe,jacob.wolfe476@example.com,Chess,6,Strategist,40,Thinker
+P477,Jacob Gray,jacob.gray477@example.com,FIFA,1,Supporter,61,Leader
+P478,Christopher Ray,christopher.ray478@example.com,FIFA,7,Defender,13,Balanced
+P479,Noah Stone,noah.stone479@example.com,FIFA,10,Attacker,49,Balanced
+P480,Andrew Stone,andrew.stone480@example.com,DOTA 2,1,Coordinator,54,Thinker
+P481,Owen Yates,owen.yates481@example.com,Valorant,9,Coordinator,57,Thinker
+P482,Leo Cole,leo.cole482@example.com,DOTA 2,9,Attacker,44,Leader
+P483,Andrew Reed,andrew.reed483@example.com,FIFA,1,Strategist,92,Thinker
+P484,Liam Brooks,liam.brooks484@example.com,DOTA 2,5,Supporter,14,Thinker
+P485,Nathan Hale,nathan.hale485@example.com,FIFA,3,Coordinator,28,Balanced
+P486,Alexander Ford,alexander.ford486@example.com,Chess,5,Strategist,2,Balanced
+P487,Christopher Ford,christopher.ford487@example.com,CS:GO,8,Attacker,75,Balanced
+P488,Noah Stone,noah.stone488@example.com,Valorant,9,Coordinator,58,Thinker
+P489,Grayson Blake,grayson.blake489@example.com,DOTA 2,3,Attacker,58,Leader
+P490,Mason Knox,mason.knox490@example.com,Chess,10,Strategist,34,Leader
+P491,Andrew Hayes,andrew.hayes491@example.com,Valorant,9,Strategist,53,Thinker
+P492,Oliver Brooks,oliver.brooks492@example.com,CS:GO,4,Attacker,28,Balanced
+P493,Leo Hale,leo.hale493@example.com,FIFA,6,Attacker,79,Thinker
+P494,David West,david.west494@example.com,Valorant,2,Attacker,90,Balanced
+P495,Alexander Gray,alexander.gray495@example.com,Valorant,10,Coordinator,35,Leader
+P496,Evan Ford,evan.ford496@example.com,Valorant,9,Supporter,60,Thinker
+P497,Ryan Hayes,ryan.hayes497@example.com,DOTA 2,7,Coordinator,77,Leader
+P498,Aiden Hayes,aiden.hayes498@example.com,DOTA 2,6,Strategist,26,Thinker
+P499,Owen Vance,owen.vance499@example.com,FIFA,7,Supporter,95,Thinker
+P500,Wyatt West,wyatt.west500@example.com,Valorant,1,Defender,51,Thinker
+P012,Evan Cruz,evan.cruz12@example.com,Valorant,3,Supporter,49,Thinker
+P013,Oliver Reed,oliver.reed13@example.com,CS:GO,4,Coordinator,42,Balanced
+P014,Nathan Rhodes,nathan.rhodes14@example.com,Chess,4,Strategist,93,Leader
+P015,Grayson Brooks,grayson.brooks15@example.com,DOTA 2,5,Strategist,70,Thinker
+P016,Samuel Reed,samuel.reed16@example.com,Chess,4,Attacker,66,Balanced
+P017,Noah King,noah.king17@example.com,DOTA 2,10,Defender,99,Thinker
+P018,Julian Hayes,julian.hayes18@example.com,CS:GO,3,Supporter,100,Balanced
+P019,Evan Frost,evan.frost19@example.com,Valorant,2,Supporter,76,Thinker
+P020,Mason Blake,mason.blake20@example.com,CS:GO,6,Attacker,60,Thinker
+P021,Henry King,henry.king21@example.com,FIFA,5,Coordinator,40,Leader
+P022,Nathan Parks,nathan.parks22@example.com,Valorant,3,Coordinator,30,Thinker
+P023,Ryan Blake,ryan.blake23@example.com,Chess,3,Supporter,73,Thinker
