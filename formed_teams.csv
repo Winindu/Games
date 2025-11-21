@@ -1,101 +1,96 @@
 TeamID,PlayerID,PlayerName,Game,Role,PersonalityType,SkillLevel
-1,P068,Luke West,Valorant,Attacker,Thinker,7
-1,P001,Liam Frost,FIFA,Defender,Thinker,5
-1,P017,Noah Fox,DOTA 2,Strategist,Thinker,5
-1,P100,Nathan King,CS:GO,Attacker,Thinker,7
-1,P044,Lucas Lane,CS:GO,Attacker,Thinker,5
-2,P051,Samuel Perry,CS:GO,Supporter,Thinker,7
-2,P038,Alexander Wolfe,FIFA,Attacker,Thinker,5
-2,P049,Hunter Holt,DOTA 2,Defender,Leader,5
-2,P055,Mason Holt,CS:GO,Supporter,Leader,7
-2,P053,Max Ford,FIFA,Strategist,Leader,7
-3,P062,Ethan Cole,Chess,Defender,Leader,7
-3,P067,Wyatt Reed,FIFA,Supporter,Thinker,7
-3,P003,Hunter Ray,DOTA 2,Strategist,Thinker,5
-3,P024,Caleb Ford,FIFA,Attacker,Thinker,5
-3,P056,Julian Holt,Chess,Attacker,Balanced,7
-4,P063,Samuel Mills,FIFA,Attacker,Leader,7
-4,P069,Carter Drake,Valorant,Supporter,Thinker,7
-4,P006,Noah West,Chess,Strategist,Thinker,5
-4,P026,Eli Fox,Valorant,Defender,Thinker,5
-4,P046,Evan Cruz,FIFA,Attacker,Thinker,5
-5,P066,Nathan Hayes,Chess,Strategist,Leader,7
-5,P072,Grayson Wade,Chess,Defender,Thinker,7
-5,P002,Caleb Holt,Valorant,Supporter,Thinker,5
-5,P027,Aiden Dale,CS:GO,Attacker,Thinker,5
-5,P059,Grayson Banks,DOTA 2,Defender,Balanced,7
-6,P071,Hunter Fox,DOTA 2,Attacker,Leader,7
-6,P074,Hunter Stone,FIFA,Strategist,Thinker,7
-6,P008,Ethan Hayes,Valorant,Defender,Thinker,5
-6,P019,Mason Dale,Valorant,Supporter,Thinker,5
-6,P077,Lucas Knox,Chess,Supporter,Balanced,7
-7,P086,Lucas Drake,DOTA 2,Attacker,Leader,7
-7,P075,Wyatt Rhodes,Valorant,Supporter,Thinker,7
-7,P011,Logan Dale,Valorant,Defender,Thinker,5
-7,P018,Grayson Rhine,Chess,Strategist,Thinker,5
-7,P082,Owen Perry,FIFA,Supporter,Balanced,7
-8,P089,James Perry,DOTA 2,Strategist,Leader,7
-8,P073,Samuel Wade,Valorant,Attacker,Thinker,7
-8,P010,Logan Banks,DOTA 2,Supporter,Thinker,5
-8,P035,Oliver Wade,FIFA,Defender,Thinker,5
-8,P070,Lucas Grant,Valorant,Supporter,Balanced,7
-9,P092,Liam Ford,FIFA,Supporter,Leader,7
-9,P078,Logan Fox,CS:GO,Defender,Thinker,7
-9,P005,Isaac Knox,FIFA,Attacker,Thinker,5
-9,P025,Mason Hart,DOTA 2,Strategist,Thinker,5
-9,P094,Caleb Ellis,Chess,Supporter,Balanced,7
-10,P093,Caleb Grant,CS:GO,Defender,Leader,7
-10,P076,Carter Rhodes,DOTA 2,Supporter,Thinker,7
-10,P013,Grayson Mills,Valorant,Attacker,Thinker,5
-10,P029,Ethan Knox,Chess,Strategist,Thinker,5
-10,P083,Henry Blake,FIFA,Defender,Balanced,7
-11,P098,Liam Hart,Chess,Strategist,Leader,7
-11,P079,Isaac King,Valorant,Defender,Thinker,7
-11,P015,Wyatt Knox,FIFA,Supporter,Thinker,5
-11,P033,Carter Blake,Chess,Attacker,Thinker,5
-11,P020,Evan Knox,DOTA 2,Defender,Balanced,5
-12,P099,Nathan Brooks,CS:GO,Attacker,Leader,7
-12,P080,Theo Banks,Valorant,Strategist,Thinker,7
-12,P014,Evan Wolfe,DOTA 2,Defender,Thinker,5
-12,P037,Logan Hart,DOTA 2,Supporter,Thinker,5
-12,P021,Ethan King,Chess,Attacker,Balanced,5
-13,P096,Leo Wade,Chess,Attacker,Leader,7
-13,P081,Aiden Ray,CS:GO,Defender,Thinker,7
-13,P016,Hunter Cole,FIFA,Supporter,Thinker,5
-13,P032,Caleb Mills,DOTA 2,Strategist,Thinker,5
-13,P022,Logan Frost,DOTA 2,Supporter,Balanced,5
-14,P004,Wyatt Blake,CS:GO,Defender,Leader,5
-14,P052,Samuel Fox,Chess,Attacker,Thinker,7
-14,P087,Max Rhine,CS:GO,Strategist,Thinker,7
-14,P039,James Hart,FIFA,Supporter,Thinker,5
-14,P023,Lucas Cole,DOTA 2,Strategist,Balanced,5
-15,P007,Logan Reed,Valorant,Supporter,Leader,5
-15,P057,Grayson Brooks,Chess,Attacker,Thinker,7
-15,P085,Liam Ellis,Chess,Defender,Thinker,7
-15,P034,Jameson Ellis,CS:GO,Strategist,Thinker,5
-15,P028,Noah Grant,Valorant,Supporter,Balanced,5
-16,P009,Hunter Grant,Chess,Strategist,Leader,5
-16,P054,Leo Stone,Valorant,Supporter,Thinker,7
-16,P084,Liam Lane,Chess,Attacker,Thinker,7
-16,P036,Hunter Ellis,Valorant,Defender,Thinker,5
-16,P030,Jameson Hart,CS:GO,Defender,Balanced,5
-17,P012,Oliver Mills,FIFA,Attacker,Leader,5
-17,P058,Evan Fox,CS:GO,Strategist,Thinker,7
-17,P088,Theo Grant,DOTA 2,Supporter,Thinker,7
-17,P047,Alexander Rhine,DOTA 2,Defender,Thinker,5
-17,P041,Leo Brooks,Valorant,Attacker,Balanced,5
-18,P031,Luke Wolfe,FIFA,Attacker,Leader,5
-18,P064,Grayson Rhodes,CS:GO,Supporter,Thinker,7
-18,P090,Evan Reed,CS:GO,Defender,Thinker,7
-18,P048,Owen Rhodes,Chess,Strategist,Thinker,5
-18,P042,Owen King,DOTA 2,Defender,Balanced,5
-19,P040,James West,CS:GO,Strategist,Leader,5
-19,P060,Ethan Wade,Valorant,Attacker,Thinker,7
-19,P091,Nathan Holt,DOTA 2,Defender,Thinker,7
-19,P061,Noah Hart,CS:GO,Supporter,Balanced,7
-19,P043,Leo Blake,FIFA,Supporter,Balanced,5
-20,P045,Liam Cruz,CS:GO,Attacker,Leader,5
-20,P065,Lucas Mills,FIFA,Supporter,Thinker,7
-20,P097,James Lane,Chess,Defender,Thinker,7
-20,P095,Evan Cole,CS:GO,Strategist,Balanced,7
-20,P050,Leo Rhodes,Valorant,Strategist,Balanced,5
+1,P023,Participant_23,CS:GO,Defender,Balanced,3
+1,P040,Participant_40,Chess,Coordinator,Leader,9
+1,P019,Participant_19,FIFA,Supporter,Leader,9
+1,P052,Participant_52,FIFA,Attacker,Leader,2
+1,P091,Participant_91,FIFA,Strategist,Leader,10
+2,P025,Participant_25,FIFA,Coordinator,Leader,9
+2,P028,Participant_28,CS:GO,Defender,Leader,8
+2,P001,Participant_1,Chess,Strategist,Leader,2
+2,P043,Participant_43,DOTA 2,Defender,Leader,2
+2,P031,Participant_31,Basketball,Strategist,Leader,8
+3,P037,Participant_37,DOTA 2,Attacker,Leader,8
+3,P034,Participant_34,FIFA,Supporter,Leader,7
+3,P070,Participant_70,Basketball,Coordinator,Leader,1
+3,P061,Participant_61,CS:GO,Strategist,Leader,7
+3,P090,Participant_90,Chess,Coordinator,Thinker,5
+4,P082,Participant_82,Valorant,Attacker,Leader,10
+4,P077,Participant_77,FIFA,Attacker,Balanced,2
+4,P058,Participant_58,Valorant,Defender,Leader,3
+4,P022,Participant_22,Chess,Attacker,Leader,9
+4,P064,Participant_64,CS:GO,Supporter,Leader,6
+5,P049,Participant_49,Basketball,Supporter,Leader,3
+5,P033,Participant_33,FIFA,Defender,Thinker,7
+5,P021,Participant_21,FIFA,Strategist,Thinker,4
+5,P035,Participant_35,Basketball,Coordinator,Balanced,8
+5,P054,Participant_54,Valorant,Supporter,Thinker,8
+6,P094,Participant_94,CS:GO,Supporter,Leader,2
+6,P081,Participant_81,FIFA,Strategist,Thinker,10
+6,P012,Participant_12,DOTA 2,Attacker,Thinker,3
+6,P053,Participant_53,DOTA 2,Defender,Balanced,7
+6,P087,Participant_87,Basketball,Attacker,Thinker,4
+7,P067,Participant_67,Basketball,Attacker,Leader,1
+7,P036,Participant_36,Chess,Strategist,Thinker,9
+7,P003,Participant_3,FIFA,Defender,Thinker,4
+7,P029,Participant_29,Basketball,Supporter,Balanced,5
+7,P044,Participant_44,FIFA,Supporter,Balanced,6
+8,P004,Participant_4,Basketball,Supporter,Leader,4
+8,P057,Participant_57,CS:GO,Attacker,Thinker,7
+8,P045,Participant_45,Chess,Coordinator,Thinker,2
+8,P086,Participant_86,FIFA,Strategist,Balanced,9
+8,P075,Participant_75,Valorant,Coordinator,Thinker,8
+9,P013,Participant_13,DOTA 2,Defender,Leader,4
+9,P024,Participant_24,DOTA 2,Supporter,Thinker,7
+9,P030,Participant_30,CS:GO,Coordinator,Thinker,4
+9,P092,Participant_92,Basketball,Attacker,Balanced,7
+9,P093,Participant_93,CS:GO,Defender,Thinker,4
+10,P088,Participant_88,FIFA,Defender,Leader,4
+10,P009,Participant_9,CS:GO,Supporter,Thinker,6
+10,P060,Participant_60,CS:GO,Coordinator,Thinker,4
+10,P011,Participant_11,Basketball,Strategist,Balanced,8
+10,P089,Participant_89,Chess,Supporter,Balanced,6
+11,P055,Participant_55,Chess,Coordinator,Leader,8
+11,P069,Participant_69,CS:GO,Supporter,Thinker,5
+11,P018,Participant_18,FIFA,Defender,Thinker,3
+11,P047,Participant_47,DOTA 2,Attacker,Balanced,10
+11,P041,Participant_41,Basketball,Strategist,Balanced,5
+12,P073,Participant_73,DOTA 2,Defender,Leader,8
+12,P084,Participant_84,FIFA,Supporter,Thinker,5
+12,P006,Participant_6,CS:GO,Strategist,Thinker,2
+12,P005,Participant_5,CS:GO,Coordinator,Balanced,9
+12,P062,Participant_62,Basketball,Attacker,Balanced,6
+13,P046,Participant_46,CS:GO,Strategist,Leader,5
+13,P027,Participant_27,Chess,Attacker,Thinker,6
+13,P065,Participant_65,DOTA 2,Coordinator,Balanced,7
+13,P056,Participant_56,Basketball,Strategist,Balanced,4
+13,P083,Participant_83,DOTA 2,Defender,Balanced,10
+14,P079,Participant_79,Chess,Supporter,Leader,5
+14,P048,Participant_48,Valorant,Defender,Thinker,6
+14,P002,Participant_2,FIFA,Attacker,Balanced,5
+14,P050,Participant_50,Basketball,Coordinator,Balanced,5
+14,P042,Participant_42,DOTA 2,Attacker,Thinker,7
+15,P032,Participant_32,DOTA 2,Attacker,Balanced,2
+15,P095,Participant_95,CS:GO,Coordinator,Balanced,2
+15,P076,Participant_76,FIFA,Strategist,Leader,7
+15,P039,Participant_39,FIFA,Supporter,Thinker,5
+15,P026,Participant_26,Chess,Strategist,Balanced,8
+16,P068,Participant_68,Chess,Defender,Balanced,1
+16,P016,Participant_16,CS:GO,Strategist,Leader,6
+16,P078,Participant_78,FIFA,Defender,Thinker,6
+16,P059,Participant_59,DOTA 2,Supporter,Balanced,4
+16,P096,Participant_96,DOTA 2,Strategist,Thinker,8
+17,P072,Participant_72,DOTA 2,Attacker,Thinker,5
+17,P071,Participant_71,Chess,Strategist,Balanced,8
+17,P020,Participant_20,Valorant,Coordinator,Balanced,3
+17,P038,Participant_38,Valorant,Defender,Balanced,1
+17,P085,Participant_85,Basketball,Coordinator,Leader,10
+18,P007,Participant_7,DOTA 2,Attacker,Leader,5
+18,P015,Participant_15,DOTA 2,Coordinator,Thinker,8
+18,P051,Participant_51,FIFA,Strategist,Thinker,2
+18,P008,Participant_8,Valorant,Defender,Balanced,10
+18,P014,Participant_14,FIFA,Supporter,Balanced,3
+19,P010,Participant_10,Valorant,Coordinator,Leader,5
+19,P063,Participant_63,Chess,Defender,Thinker,8
+19,P066,Participant_66,Chess,Strategist,Thinker,1
+19,P017,Participant_17,CS:GO,Attacker,Balanced,10
+19,P074,Participant_74,FIFA,Supporter,Balanced,3

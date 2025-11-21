@@ -471,7 +471,7 @@ public class TeamBuilder {
 
             // Load participants
 //            builder.loadParticipants("participants_sample.csv");
-            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_100_constraints.csv");
+            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_sample.csv");
 //            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_sample.csv");
 //                                               C:\Users\RichardxMartin\OneDrive\OOP\oopcw\src\code\participants_sample.csv
             // Form teams
