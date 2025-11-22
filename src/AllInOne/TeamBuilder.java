@@ -494,70 +494,116 @@ public class TeamBuilder {
 
     // Main method
     public static void main(String[] args) {
-        try {Scanner sc = new Scanner(System.in);
+        try {
+            Scanner sc = new Scanner(System.in);
             int choice = -1;
 
+            // Default settings
+            int teamSize = 5;
+            int gameCap = 2;
+            int minRoles = 3;
+            int minLeaders = 1;
+            int maxLeaders = 1;
+            int minThinkers = 1;
+            int maxThinkers = 2;
+
+            TeamBuilder builder = null; // <-- IMPORTANT (global inside main)
+            String csvPath = null;
+
             while (choice != 3) {
-                System.out.println("\n===== TEAM BUILDER MENU =====");
-                System.out.println("1. Complete Survey (Coming Soon)");
+                System.out.println("\n===== USER MENU =====");
+                System.out.println("1. Complete Survey ");
                 System.out.println("2. Upload CSV & Form Teams");
                 System.out.println("3. Exit");
                 System.out.print("Enter your choice: ");
 
                 choice = sc.nextInt();
+                sc.nextLine();
 
                 if (choice == 1) {
                     System.out.println("\n--- Survey feature will be added later ---\n");
                 }
                 else if (choice == 2) {
 
-                    // =============================
-                    // TEAM FORMATION CONFIG INPUTS
-                    // =============================
+                    System.out.print("Enter CSV file path (leave empty to keep previous): ");
+                    String input = sc.nextLine();
 
-                    System.out.print("Enter team size: ");
-                    int teamSize = sc.nextInt();
+                    if (!input.trim().isEmpty()) {
+                        csvPath = input;      // user entered a new path
+                        System.out.println("CSV path updated.");
+                    } else {
+                        System.out.println("Using previous CSV path: " + csvPath);
+                    }
 
-                    System.out.print("Enter game cap: ");
-                    int gameCap = sc.nextInt();
 
-                    System.out.print("Enter minimum number of different roles: ");
-                    int minRoles = sc.nextInt();
+                    int subChoice = -1;
 
-                    System.out.print("Enter minimum Leaders: ");
-                    int minLeaders = sc.nextInt();
+                    while (subChoice != 5) {
+                        System.out.println("\n===== TEAM BUILDER MENU =====");
+                        System.out.println("1. Define Teamsize and Constraints");
+                        System.out.println("2. Form Teams");
+                        System.out.println("3. View Teams");  // <-- YOU ADDED THIS
+                        System.out.println("4. Export Teams");
+                        System.out.println("5. Back to USER MENU");
+                        System.out.print("Enter your choice: ");
+                        subChoice = sc.nextInt();
+                        sc.nextLine();
 
-                    System.out.print("Enter maximum Leaders: ");
-                    int maxLeaders = sc.nextInt();
+                        if (subChoice == 1) {
+                            System.out.print("Enter team size: ");
+                            teamSize = sc.nextInt();
 
-                    System.out.print("Enter minimum Thinkers: ");
-                    int minThinkers = sc.nextInt();
+                            System.out.print("Enter game cap: ");
+                            gameCap = sc.nextInt();
 
-                    System.out.print("Enter maximum Thinkers: ");
-                    int maxThinkers = sc.nextInt();
+                            System.out.print("Enter minimum roles: ");
+                            minRoles = sc.nextInt();
 
-                    sc.nextLine(); // clear newline
+                            System.out.print("Enter minimum Leaders: ");
+                            minLeaders = sc.nextInt();
 
-                    System.out.print("Enter CSV file path: ");
-                    String csvPath = sc.nextLine();
+                            System.out.print("Enter maximum Leaders: ");
+                            maxLeaders = sc.nextInt();
 
-                    // =============================
-                    // RUN TEAM BUILDER
-                    // =============================
-                    TeamBuilder builder = new TeamBuilder(
-                            teamSize, gameCap, minRoles,
-                            minLeaders, maxLeaders,
-                            minThinkers, maxThinkers
-                    );
+                            System.out.print("Enter minimum Thinkers: ");
+                            minThinkers = sc.nextInt();
 
-                    builder.loadParticipants(csvPath);
-                    builder.formTeams();
-                    builder.optimizeTeams();
-                    builder.displayResults();
-                    builder.saveTeams("formed_teams.csv");
+                            System.out.print("Enter maximum Thinkers: ");
+                            maxThinkers = sc.nextInt();
+                            sc.nextLine();
+                        }
+                        else if (subChoice == 2) {
+                            builder = new TeamBuilder(teamSize, gameCap, minRoles,
+                                    minLeaders, maxLeaders,
+                                    minThinkers, maxThinkers);
 
-                    System.out.println("\nTeams have been formed successfully!");
-                    System.out.println("Saved to formed_teams.csv\n");
+                            builder.loadParticipants(csvPath);
+                            builder.formTeams();
+                            builder.optimizeTeams();
+                            builder.saveTeams("formed_teams.csv");
+
+                            System.out.println("\nTeams formed successfully!");
+                        }
+                        else if (subChoice == 3) {
+                            if (builder == null) {
+                                System.out.println("\n❗ No teams have been formed yet!");
+                            } else {
+                                builder.displayResults();  // <-- SHOW TEAMS HERE
+                            }
+                        }
+                        else if (subChoice == 4) {
+                            if (builder != null) {
+                                builder.saveTeams("formed_teams.csv");
+                                System.out.println("Teams exported to formed_teams.csv");
+                            } else {
+                                System.out.println("No teams to export!");
+                            }
+                        }
+                        else if (subChoice == 5) {
+                            System.out.println("Returning to USER MENU...");
+                            break;
+                        }
+                    }
                 }
                 else if (choice == 3) {
                     System.out.println("Exiting program...");
@@ -566,13 +612,9 @@ public class TeamBuilder {
                     System.out.println("Invalid choice. Try again.");
                 }
             }
-
-
-        } catch (IOException e) {
-            System.err.println("File error: " + e.getMessage());
         } catch (Exception e) {
-            System.err.println("Error: " + e.getMessage());
             e.printStackTrace();
         }
     }
+
 }
