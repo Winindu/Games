@@ -2,137 +2,7 @@ package code;
 
 import java.io.*;
 import java.util.*;
-//codeB-->
-// Participant class - represents a club member
-class Participant {
-    String id;
-    String name;
-    String email;
-    String game;
-    int skillLevel;
-    String role;
-    int personalityScore;
-    String personalityType;
 
-    public Participant(String id, String name, String email, String game,
-                       int skillLevel, String role, int personalityScore) {
-        this.id = id;
-        this.name = name;
-        this.email = email;
-        this.game = game;
-        this.skillLevel = skillLevel;
-        this.role = role;
-        this.personalityScore = personalityScore;
-        this.personalityType = calculatePersonalityType(personalityScore);
-    }
-
-    private String calculatePersonalityType(int score) {
-        if (score >= 90 && score <= 100) return "Leader";
-        else if (score >= 70 && score <= 89) return "Balanced";
-        else if (score >= 50 && score <= 69) return "Thinker";
-        else return "Unknown";
-    }
-
-    @Override
-    public String toString() {
-        return String.format("%s (%s) - %s, %s, Skill:%d, %s",
-                name, id, game, role, skillLevel, personalityType);
-    }
-}
-
-// Team class - represents a formed team
-class Team {
-    int teamId;
-    List<Participant> members;
-    Map<String, Integer> gameCount;
-    Set<String> roles;
-    Map<String, Integer> personalityCount;
-    double avgSkill;
-
-    public Team(int teamId) {
-        this.teamId = teamId;
-        this.members = new ArrayList<>();
-        this.gameCount = new HashMap<>();
-        this.roles = new HashSet<>();
-        this.personalityCount = new HashMap<>();
-        this.personalityCount.put("Leader", 0);
-        this.personalityCount.put("Thinker", 0);
-        this.personalityCount.put("Balanced", 0);
-        this.personalityCount.put("Unknown", 0);
-
-        this.avgSkill = 0.0;
-    }
-
-    public void addMember(Participant p) {
-        members.add(p);
-        gameCount.put(p.game, gameCount.getOrDefault(p.game, 0) + 1);
-        roles.add(p.role);
-        personalityCount.put(p.personalityType,
-                personalityCount.get(p.personalityType) + 1);
-        updateAvgSkill();
-    }
-
-    public void removeMember(Participant p) {
-        members.remove(p);
-        gameCount.put(p.game, gameCount.get(p.game) - 1);
-        if (gameCount.get(p.game) == 0) {
-            gameCount.remove(p.game);
-        }
-        personalityCount.put(p.personalityType,
-                personalityCount.get(p.personalityType) - 1);
-
-        // Recalculate roles
-        roles.clear();
-        for (Participant m : members) {
-            roles.add(m.role);
-        }
-        updateAvgSkill();
-    }
-
-    private void updateAvgSkill() {
-        if (members.isEmpty()) {
-            avgSkill = 0.0;
-            return;
-        }
-        int total = 0;
-        for (Participant p : members) {
-            total += p.skillLevel;
-        }
-        avgSkill = (double) total / members.size();
-    }
-
-    public int getGameCount(String game) {
-        return gameCount.getOrDefault(game, 0);
-    }
-
-    public boolean isFull(int teamSize) {
-        return members.size() >= teamSize;
-    }
-
-    public int size() {
-        return members.size();
-    }
-
-    @Override
-    public String toString() {
-        StringBuilder sb = new StringBuilder();
-        sb.append("\n=== Team ").append(teamId).append(" ===\n");
-        sb.append("Members: ").append(members.size()).append("\n");
-        sb.append("Avg Skill: ").append(String.format("%.2f", avgSkill)).append("\n");
-        sb.append("Roles: ").append(roles).append("\n");
-        sb.append("Personalities: Leader=").append(personalityCount.get("Leader"))
-                .append(", Thinker=").append(personalityCount.get("Thinker"))
-                .append(", Balanced=").append(personalityCount.get("Balanced")).append("\n");
-        sb.append("Games: ").append(gameCount).append("\n");
-        sb.append("Players:\n");
-        for (Participant p : members) {
-            sb.append("  - ").append(p).append("\n");
-        }
-        return sb.toString();
-    }
-}
-
-// Main TeamBuilder class
 public class TeamBuilder {
     private List<Participant> participants;
     private List<Team> teams;
@@ -350,9 +220,9 @@ public class TeamBuilder {
             violations.add("Insufficient Thinkers");
         }
 
-//        if (thinkers > maxThinkers) {
-//            violations.add("Too much Thinkers");
-//        }
+        if (thinkers > maxThinkers) {
+            violations.add("Too much Thinkers");
+        }
 
 //        if (team.personalityCount.get("Leader") < 1) {
 //            violations.add("Missing Leader");
@@ -507,7 +377,7 @@ public class TeamBuilder {
 
             // Load participants
 //            builder.loadParticipants("participants_sample.csv");
-            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_sample.csv");
+            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_50.csv");
 //            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_sample.csv");
 //                                               C:\Users\RichardxMartin\OneDrive\OOP\oopcw\src\code\participants_sample.csv
             // Form teams
@@ -530,6 +400,10 @@ public class TeamBuilder {
         }
     }
 }
+
+
+
+
 //  OUTPUT when run;
 //"C:\Program Files\Java\jdk-23\bin\java.exe" "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2024.2.3\lib\idea_rt.jar=5318:C:\Program Files\JetBrains\IntelliJ IDEA 2024.2.3\bin" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath C:\Users\RichardxMartin\OneDrive\OOP\oopcw\out\production\oopcw code.TeamBuilder
 //        Loaded 100 participants
