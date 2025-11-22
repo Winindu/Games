@@ -495,32 +495,41 @@ public class TeamBuilder {
     // Main method
     public static void main(String[] args) {
         try {
-            // Configuration
-            int teamSize = 5;
-            int gameCap = 3;
-            int minRoles = 3;
-            int minLeaders = 1;
-            int maxLeaders = 1;
-            int minThinkers= 1;
-            int maxThinkers = 2;
+            Scanner sc = new Scanner(System.in);
 
-            code.TeamBuilder builder = new code.TeamBuilder(teamSize, gameCap, minRoles,minLeaders,maxLeaders,minThinkers,maxThinkers);
+            System.out.print("Enter team size: ");
+            int teamSize = sc.nextInt();
 
-            // Load participants
-//            builder.loadParticipants("participants_sample.csv");
-            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_50.csv");
-//            builder.loadParticipants("C:\\Users\\RichardxMartin\\OneDrive\\OOP\\oopcw\\src\\code\\participants_sample.csv");
-//                                               C:\Users\RichardxMartin\OneDrive\OOP\oopcw\src\code\participants_sample.csv
-            // Form teams
+            System.out.print("Enter game cap: ");
+            int gameCap = sc.nextInt();
+
+            System.out.print("Enter minimum number of different roles: ");
+            int minRoles = sc.nextInt();
+
+            System.out.print("Enter minimum Leaders: ");
+            int minLeaders = sc.nextInt();
+
+            System.out.print("Enter maximum Leaders: ");
+            int maxLeaders = sc.nextInt();
+
+            System.out.print("Enter minimum Thinkers: ");
+            int minThinkers = sc.nextInt();
+
+            System.out.print("Enter maximum Thinkers: ");
+            int maxThinkers = sc.nextInt();
+
+            TeamBuilder builder = new TeamBuilder(teamSize, gameCap, minRoles,
+                    minLeaders, maxLeaders,
+                    minThinkers, maxThinkers);
+            System.out.print("Enter CSV file path: ");
+            sc.nextLine();  // consume leftover newline
+            String csvPath = sc.nextLine();
+
+            builder.loadParticipants(csvPath);
+
             builder.formTeams();
-
-            // Optimize teams
             builder.optimizeTeams();
-
-            // Display results
             builder.displayResults();
-
-            // Save to file
             builder.saveTeams("formed_teams.csv");
 
         } catch (IOException e) {
