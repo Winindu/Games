@@ -720,7 +720,7 @@ public class TeamBuilder {
                             System.out.println(builder.participants.size());
 
                             // CLEAR survey list after merging
-                            surveyParticipants.clear();
+//                            surveyParticipants.clear();
                             builder.formTeams();
                             builder.optimizeTeams();
                             builder.saveTeams("formed_teams.csv");
