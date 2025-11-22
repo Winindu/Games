@@ -494,43 +494,79 @@ public class TeamBuilder {
 
     // Main method
     public static void main(String[] args) {
-        try {
-            Scanner sc = new Scanner(System.in);
+        try {Scanner sc = new Scanner(System.in);
+            int choice = -1;
 
-            System.out.print("Enter team size: ");
-            int teamSize = sc.nextInt();
+            while (choice != 3) {
+                System.out.println("\n===== TEAM BUILDER MENU =====");
+                System.out.println("1. Complete Survey (Coming Soon)");
+                System.out.println("2. Upload CSV & Form Teams");
+                System.out.println("3. Exit");
+                System.out.print("Enter your choice: ");
 
-            System.out.print("Enter game cap: ");
-            int gameCap = sc.nextInt();
+                choice = sc.nextInt();
 
-            System.out.print("Enter minimum number of different roles: ");
-            int minRoles = sc.nextInt();
+                if (choice == 1) {
+                    System.out.println("\n--- Survey feature will be added later ---\n");
+                }
+                else if (choice == 2) {
 
-            System.out.print("Enter minimum Leaders: ");
-            int minLeaders = sc.nextInt();
+                    // =============================
+                    // TEAM FORMATION CONFIG INPUTS
+                    // =============================
 
-            System.out.print("Enter maximum Leaders: ");
-            int maxLeaders = sc.nextInt();
+                    System.out.print("Enter team size: ");
+                    int teamSize = sc.nextInt();
 
-            System.out.print("Enter minimum Thinkers: ");
-            int minThinkers = sc.nextInt();
+                    System.out.print("Enter game cap: ");
+                    int gameCap = sc.nextInt();
 
-            System.out.print("Enter maximum Thinkers: ");
-            int maxThinkers = sc.nextInt();
+                    System.out.print("Enter minimum number of different roles: ");
+                    int minRoles = sc.nextInt();
 
-            TeamBuilder builder = new TeamBuilder(teamSize, gameCap, minRoles,
-                    minLeaders, maxLeaders,
-                    minThinkers, maxThinkers);
-            System.out.print("Enter CSV file path: ");
-            sc.nextLine();  // consume leftover newline
-            String csvPath = sc.nextLine();
+                    System.out.print("Enter minimum Leaders: ");
+                    int minLeaders = sc.nextInt();
 
-            builder.loadParticipants(csvPath);
+                    System.out.print("Enter maximum Leaders: ");
+                    int maxLeaders = sc.nextInt();
 
-            builder.formTeams();
-            builder.optimizeTeams();
-            builder.displayResults();
-            builder.saveTeams("formed_teams.csv");
+                    System.out.print("Enter minimum Thinkers: ");
+                    int minThinkers = sc.nextInt();
+
+                    System.out.print("Enter maximum Thinkers: ");
+                    int maxThinkers = sc.nextInt();
+
+                    sc.nextLine(); // clear newline
+
+                    System.out.print("Enter CSV file path: ");
+                    String csvPath = sc.nextLine();
+
+                    // =============================
+                    // RUN TEAM BUILDER
+                    // =============================
+                    TeamBuilder builder = new TeamBuilder(
+                            teamSize, gameCap, minRoles,
+                            minLeaders, maxLeaders,
+                            minThinkers, maxThinkers
+                    );
+
+                    builder.loadParticipants(csvPath);
+                    builder.formTeams();
+                    builder.optimizeTeams();
+                    builder.displayResults();
+                    builder.saveTeams("formed_teams.csv");
+
+                    System.out.println("\nTeams have been formed successfully!");
+                    System.out.println("Saved to formed_teams.csv\n");
+                }
+                else if (choice == 3) {
+                    System.out.println("Exiting program...");
+                }
+                else {
+                    System.out.println("Invalid choice. Try again.");
+                }
+            }
+
 
         } catch (IOException e) {
             System.err.println("File error: " + e.getMessage());
