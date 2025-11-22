@@ -3,6 +3,10 @@ package AllInOne;
 import java.io.*;
 import java.util.*;
 
+//package AllInOne;
+
+import java.util.*;
+
 
 class Participant {
     String id;
@@ -133,6 +137,121 @@ class Team {
     }
 }
 
+class Survey {
+
+    // Allowed roles
+    private static final List<String> VALID_ROLES = Arrays.asList(
+            "Defender", "Supporter", "Coordinator", "Strategist", "Attacker"
+    );
+
+    public static Participant conductSurvey(Scanner sc) {
+
+        System.out.println("=== TeamMate Survey ===");
+
+        System.out.print("Enter Name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter Email: ");
+        String email = sc.nextLine();
+
+        System.out.print("Enter Preferred Game: ");
+        String game = sc.nextLine();
+
+        // ------------------------------
+        // Validate Skill Level (1–10)
+        // ------------------------------
+        int skillLevel = -1;
+        while (skillLevel < 1 || skillLevel > 10) {
+            System.out.print("Enter Skill Level (1–10): ");
+            try {
+                skillLevel = Integer.parseInt(sc.nextLine().trim());
+            } catch (Exception e) {
+                skillLevel = -1;
+            }
+            if (skillLevel < 1 || skillLevel > 10) {
+                System.out.println("Invalid! Skill Level must be between 1 and 10.");
+            }
+        }
+
+        // ------------------------------
+        // Validate Preferred Role
+        // ------------------------------
+        String role = "";
+        while (true) {
+            System.out.println("\nChoose Preferred Role:");
+            for (String r : VALID_ROLES) System.out.println("- " + r);
+
+            System.out.print("Enter role exactly as above: ");
+            role = sc.nextLine().trim();
+
+            if (VALID_ROLES.contains(role)) break;
+
+            System.out.println("Invalid role! Choose one from the given list.");
+        }
+
+        // ------------------------------
+        // Personality 5 Questions
+        // ------------------------------
+        System.out.println("\nAnswer each question from 1 (Strongly Disagree) to 5 (Strongly Agree)");
+
+        String[] questions = {
+                "I enjoy taking the lead and guiding others during group activities.",
+                "I prefer analyzing situations and coming up with strategic solutions.",
+                "I work well with others and enjoy collaborative teamwork.",
+                "I am calm under pressure and can help maintain team morale.",
+                "I like making quick decisions and adapting in dynamic situations."
+        };
+
+        int total = 0;
+        for (int i = 0; i < 5; i++) {
+            int ans = 0;
+            while (ans < 1 || ans > 5) {
+                System.out.print("Q" + (i + 1) + ": " + questions[i] + " → ");
+                try {
+                    ans = Integer.parseInt(sc.nextLine().trim());
+                } catch (Exception e) {
+                    ans = 0;
+                }
+                if (ans < 1 || ans > 5) {
+                    System.out.println("Invalid input! Enter a number between 1 and 5.");
+                }
+            }
+            total += ans;
+        }
+
+        int scaledScore = total * 4;
+
+        // ------------------------------
+        // Determine Personality Type
+        // ------------------------------
+        String personalityType;
+
+        if (scaledScore >= 90)
+            personalityType = "Leader";
+        else if (scaledScore >= 70)
+            personalityType = "Balanced";
+        else
+            personalityType = "Thinker";
+
+        System.out.println("\n=== Survey Completed ===");
+        System.out.println("Personality Score: " + scaledScore);
+        System.out.println("Personality Type: " + personalityType);
+
+        // ------------------------------
+        // Create Participant Object
+        // ------------------------------
+        return new Participant(
+                UUID.randomUUID().toString(), // auto ID
+                name,
+                email,
+                game,
+                skillLevel,
+                role,
+                scaledScore
+//                personalityType
+        );
+    }
+}
 
 public class TeamBuilder {
     private List<Participant> participants;
@@ -145,6 +264,7 @@ public class TeamBuilder {
     private int maxLeaders;
     private int minThinkers;
     private int maxThinkers;
+
 
     public TeamBuilder(int teamSize, int gameCap, int minRoles, int minLeaders,int maxLeaders, int minThinkers, int maxThinkers) {
         this.participants = new ArrayList<>();
@@ -215,6 +335,10 @@ public class TeamBuilder {
         if (type.equals("Thinker")) return 2;
         if (type.equals("Balanced")) return 3;
         return 4;
+    }
+
+    public void addParticipant(Participant p) {
+        participants.add(p);
     }
 
     // Calculate compatibility score for adding participant to team
@@ -506,6 +630,8 @@ public class TeamBuilder {
             int maxLeaders = 1;
             int minThinkers = 1;
             int maxThinkers = 2;
+            List<Participant> surveyParticipants = new ArrayList<>();
+
 
             TeamBuilder builder = null; // <-- IMPORTANT (global inside main)
             String csvPath = null;
@@ -521,7 +647,12 @@ public class TeamBuilder {
                 sc.nextLine();
 
                 if (choice == 1) {
-                    System.out.println("\n--- Survey feature will be added later ---\n");
+                    Participant p = Survey.conductSurvey(sc);
+
+                    surveyParticipants.add(p);
+
+                    System.out.println("\nSurvey completed and participant stored!");
+                    System.out.println("Current survey count: " + surveyParticipants.size());
                 }
                 else if (choice == 2) {
 
@@ -541,6 +672,7 @@ public class TeamBuilder {
                     while (subChoice != 5) {
                         System.out.println("\n===== TEAM BUILDER MENU =====");
                         System.out.println("1. Define Teamsize and Constraints");
+//                        System.out.println("2. update CSV with New Survey Data");
                         System.out.println("2. Form Teams");
                         System.out.println("3. View Teams");  // <-- YOU ADDED THIS
                         System.out.println("4. Export Teams");
@@ -572,12 +704,23 @@ public class TeamBuilder {
                             maxThinkers = sc.nextInt();
                             sc.nextLine();
                         }
+
                         else if (subChoice == 2) {
                             builder = new TeamBuilder(teamSize, gameCap, minRoles,
                                     minLeaders, maxLeaders,
                                     minThinkers, maxThinkers);
 
+                            // Load from CSV
                             builder.loadParticipants(csvPath);
+
+                            // Add SURVEY participants
+                            for (Participant p : surveyParticipants) {
+                                builder.addParticipant(p);
+                            }
+                            System.out.println(builder.participants.size());
+
+                            // CLEAR survey list after merging
+                            surveyParticipants.clear();
                             builder.formTeams();
                             builder.optimizeTeams();
                             builder.saveTeams("formed_teams.csv");
