@@ -11,11 +11,8 @@ public class Main {
             Scanner sc = new Scanner(System.in);
 
             // Default constraints
-            int teamSize = 5;
-            int gameCap = 2;
-            int minRoles = 3;
-            int minLeaders = 1, maxLeaders = 1;
-            int minThinkers = 1, maxThinkers = 2;
+            Config config = Config.getInstance();
+
 
             List<Participant> surveyParticipants = new ArrayList<>();
             TeamBuilder builder = null;
@@ -81,35 +78,40 @@ public class Main {
                         // ------------- SET CONSTRAINTS -------------------
                         if (sub == 1) {
                             System.out.print("Team size: ");
-                            teamSize = Integer.parseInt(sc.nextLine());
+                            config.teamSize = Integer.parseInt(sc.nextLine());
 
                             System.out.print("Game Cap: ");
-                            gameCap = Integer.parseInt(sc.nextLine());
+                            config.gameCap = Integer.parseInt(sc.nextLine());
 
                             System.out.print("Min Roles: ");
-                            minRoles = Integer.parseInt(sc.nextLine());
+                            config.minRoles = Integer.parseInt(sc.nextLine());
 
                             System.out.print("Min Leaders: ");
-                            minLeaders = Integer.parseInt(sc.nextLine());
+                            config.minLeaders = Integer.parseInt(sc.nextLine());
 
                             System.out.print("Max Leaders: ");
-                            maxLeaders = Integer.parseInt(sc.nextLine());
+                            config.maxLeaders = Integer.parseInt(sc.nextLine());
 
                             System.out.print("Min Thinkers: ");
-                            minThinkers = Integer.parseInt(sc.nextLine());
+                            config.minThinkers = Integer.parseInt(sc.nextLine());
 
                             System.out.print("Max Thinkers: ");
-                            maxThinkers = Integer.parseInt(sc.nextLine());
+                            config.maxThinkers = Integer.parseInt(sc.nextLine());
                         }
 
                         // ------------- FORM TEAMS (THREAD) ---------------
                         else if (sub == 2) {
 
                             builder = new TeamBuilder(
-                                    teamSize, gameCap, minRoles,
-                                    minLeaders, maxLeaders,
-                                    minThinkers, maxThinkers
+                                    config.teamSize,
+                                    config.gameCap,
+                                    config.minRoles,
+                                    config.minLeaders,
+                                    config.maxLeaders,
+                                    config.minThinkers,
+                                    config.maxThinkers
                             );
+
 
                             builder.loadParticipants(csvPath);
 
