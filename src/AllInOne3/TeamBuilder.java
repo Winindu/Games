@@ -183,6 +183,40 @@ class Survey {
     }
 }
 
+class SurveyTask implements Runnable {
+    private List<Participant> surveyList;
+
+    public SurveyTask(List<Participant> surveyList) {
+        this.surveyList = surveyList;
+    }
+
+    @Override
+    public void run() {
+        Participant p = Survey.conductSurvey(new Scanner(System.in));
+        synchronized (surveyList) {
+            surveyList.add(p);
+        }
+        System.out.println("✔ Survey completed by " + p.name);
+    }
+}
+
+class TeamBuilderTask implements Runnable {
+    private TeamBuilder builder;
+
+    TeamBuilderTask(TeamBuilder builder) {
+        this.builder = builder;
+    }
+
+    @Override
+    public void run() {
+        builder.formTeams();
+        builder.optimizeTeams();
+        System.out.println("✔ Teams formed in background thread!");
+    }
+}
+
+
+
 public class TeamBuilder {
     List<Participant> participants;
     List<Team> teams;
@@ -474,14 +508,17 @@ public class TeamBuilder {
 //
 //                    System.out.println("Survey saved! Total: " + surveyParticipants.size());
 
-                    Thread surveyThread = new Thread(() -> {
-                        Participant p = Survey.conductSurvey(new Scanner(System.in));
-                        synchronized (surveyParticipants) {
-                            surveyParticipants.add(p);
-                            System.out.println("✔ Survey completed by " + p.name);
-                            System.out.println("✔ Total surveys so far: " + surveyParticipants.size());
-                        }
-                    });
+//                    Thread surveyThread = new Thread(() -> {
+//                        Participant p = Survey.conductSurvey(new Scanner(System.in));
+//                        synchronized (surveyParticipants) {
+//                            surveyParticipants.add(p);
+//                            System.out.println("✔ Survey completed by " + p.name);
+//                            System.out.println("✔ Total surveys so far: " + surveyParticipants.size());
+//                        }
+//                    });
+
+                    SurveyTask task = new SurveyTask(surveyParticipants);
+                    Thread surveyThread = new Thread(task);
                     surveyThread.start();
                     surveyThread.join();     //DEACTIVATE THIS IF CONCURRENT PROCESS NEEDED.--> BUT REMEMBER , ITS GOING TO BE MESSY IN CONSOLE
 
@@ -561,12 +598,15 @@ public class TeamBuilder {
                             final TeamBuilder finalBuilder = builder;
 
                             // CONCURRENCY FIX 13-B
-                            Thread teamThread = new Thread(() -> {
-                                finalBuilder.formTeams();
-                                finalBuilder.optimizeTeams();
-                            });
-                            teamThread.start();
-                            teamThread.join();
+//                            Thread teamThread = new Thread(() -> {
+//                                finalBuilder.formTeams();
+//                                finalBuilder.optimizeTeams();
+//                            });
+                            TeamBuilderTask t = new TeamBuilderTask(builder);
+                            Thread teamBuilderThread = new Thread(t);
+
+                            teamBuilderThread.start();
+                            teamBuilderThread.join();
 
                             builder.saveTeams("formed_teams.csv");
                             System.out.println("Teams formed!");
