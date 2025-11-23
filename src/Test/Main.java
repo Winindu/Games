@@ -119,6 +119,11 @@ public class Main {
                             for (Participant p : surveyParticipants)
                                 builder.addParticipant(p);
 
+                            // SAVE combined CSV before forming teams
+                            builder.saveCombinedCSV("combined_participants.csv");
+                            System.out.println("✔ Combined CSV saved as combined_participants.csv");
+
+
                             // Update global average skill
                             int totalSkill = 0;
                             for (Participant p : builder.participants)

@@ -267,6 +267,26 @@ public class TeamBuilder {
 
         bw.close();
     }
+    public void saveCombinedCSV(String file) throws IOException {
+        BufferedWriter bw = new BufferedWriter(new FileWriter(file));
+        bw.write("ID,Name,Email,PreferredGame,SkillLevel,PreferredRole,PersonalityScore,PersonalityType\n");
+
+        for (Participant p : participants) {
+            bw.write(
+                    p.id + "," +
+                            p.name + "," +
+                            p.email + "," +
+                            p.game + "," +
+                            p.skillLevel + "," +
+                            p.role + "," +
+                            p.personalityScore + "," +
+                            p.personalityType + "\n"
+            );
+        }
+
+        bw.close();
+    }
+
 
     // -------------------- DISPLAY --------------------
     public void displayResults() {
