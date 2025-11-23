@@ -1,0 +1,167 @@
+package Test;
+
+import java.util.*;
+import java.io.*;
+
+public class Main {
+
+    public static void main(String[] args) {
+        try {
+
+            Scanner sc = new Scanner(System.in);
+
+            // Default constraints
+            int teamSize = 5;
+            int gameCap = 2;
+            int minRoles = 3;
+            int minLeaders = 1, maxLeaders = 1;
+            int minThinkers = 1, maxThinkers = 2;
+
+            List<Participant> surveyParticipants = new ArrayList<>();
+            TeamBuilder builder = null;
+            String csvPath = null;
+
+            int choice = -1;
+
+            while (choice != 3) {
+
+                System.out.println("\n===== USER MENU =====");
+                System.out.println("1. Complete Survey");
+                System.out.println("2. Upload CSV & Form Teams");
+                System.out.println("3. Exit");
+                System.out.print("Enter choice: ");
+
+                try { choice = Integer.parseInt(sc.nextLine()); }
+                catch (Exception e) { choice = -1; }
+
+                // -----------------------------------------------------
+                // 1. SURVEY – THREAD HANDLING
+                // -----------------------------------------------------
+                if (choice == 1) {
+
+                    SurveyTask task = new SurveyTask(surveyParticipants);
+                    Thread surveyThread = new Thread(task);
+
+                    surveyThread.start();
+                    surveyThread.join(); // REMOVE if you want full concurrency
+
+                    System.out.println("Survey saved! Total participants: "
+                            + surveyParticipants.size());
+                }
+
+                // -----------------------------------------------------
+                // 2. CSV + TEAM BUILDER MENU
+                // -----------------------------------------------------
+                else if (choice == 2) {
+
+                    System.out.print("Enter CSV path (or leave empty): ");
+                    String in = sc.nextLine();
+
+                    if (!in.trim().isEmpty()) csvPath = in;
+                    else if (csvPath == null) {
+                        System.out.println("No previous CSV path found!");
+                        continue;
+                    }
+
+                    int sub = -1;
+
+                    // Submenu loop
+                    while (sub != 5) {
+                        System.out.println("\n== TEAM BUILDER MENU ==");
+                        System.out.println("1. Set Constraints");
+                        System.out.println("2. Form Teams");
+                        System.out.println("3. View Teams");
+                        System.out.println("4. Export to CSV");
+                        System.out.println("5. Back");
+                        System.out.print("Enter: ");
+
+                        try { sub = Integer.parseInt(sc.nextLine()); }
+                        catch (Exception e) { sub = -1; }
+
+                        // ------------- SET CONSTRAINTS -------------------
+                        if (sub == 1) {
+                            System.out.print("Team size: ");
+                            teamSize = Integer.parseInt(sc.nextLine());
+
+                            System.out.print("Game Cap: ");
+                            gameCap = Integer.parseInt(sc.nextLine());
+
+                            System.out.print("Min Roles: ");
+                            minRoles = Integer.parseInt(sc.nextLine());
+
+                            System.out.print("Min Leaders: ");
+                            minLeaders = Integer.parseInt(sc.nextLine());
+
+                            System.out.print("Max Leaders: ");
+                            maxLeaders = Integer.parseInt(sc.nextLine());
+
+                            System.out.print("Min Thinkers: ");
+                            minThinkers = Integer.parseInt(sc.nextLine());
+
+                            System.out.print("Max Thinkers: ");
+                            maxThinkers = Integer.parseInt(sc.nextLine());
+                        }
+
+                        // ------------- FORM TEAMS (THREAD) ---------------
+                        else if (sub == 2) {
+
+                            builder = new TeamBuilder(
+                                    teamSize, gameCap, minRoles,
+                                    minLeaders, maxLeaders,
+                                    minThinkers, maxThinkers
+                            );
+
+                            builder.loadParticipants(csvPath);
+
+                            // Add survey participants too
+                            for (Participant p : surveyParticipants)
+                                builder.addParticipant(p);
+
+                            // Update global average skill
+                            int totalSkill = 0;
+                            for (Participant p : builder.participants)
+                                totalSkill += p.skillLevel;
+
+                            builder.globalAvgSkill =
+                                    (double) totalSkill / builder.participants.size();
+
+                            // Run builder thread
+                            TeamBuilderTask task = new TeamBuilderTask(builder);
+                            Thread teamThread = new Thread(task);
+
+                            teamThread.start();
+                            teamThread.join();  // REMOVE for async/non-blocking
+
+                            System.out.println("✔ Teams formed!");
+                        }
+
+                        // ------------- VIEW TEAMS -------------------------
+                        else if (sub == 3) {
+                            if (builder != null) builder.displayResults();
+                            else System.out.println("No teams formed yet!");
+                        }
+
+                        // ------------- EXPORT TEAMS -----------------------
+                        else if (sub == 4) {
+                            if (builder != null) {
+                                builder.saveTeams("formed_teams.csv");
+                                System.out.println("✔ Teams exported!");
+                            } else {
+                                System.out.println("Nothing to export!");
+                            }
+                        }
+
+                        else if (sub == 5) {
+                            break; // return to main menu
+                        }
+                    }
+                }
+            }
+
+        } catch (Exception e) {
+            System.out.println("Application error:");
+            e.printStackTrace();
+        }
+    }
+}
+
