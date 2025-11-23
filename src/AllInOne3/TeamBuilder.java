@@ -392,7 +392,6 @@ public class TeamBuilder {
                     int newTotal = checkViolations(T1).size() + checkViolations(T2).size();
 
                     if (newTotal < oldTotal) return true;
-
                     T1.removeMember(p2);
                     T2.removeMember(p1);
                     T1.addMember(p1);
@@ -464,17 +463,33 @@ public class TeamBuilder {
                 if (choice == 1) {
 
                     // CONCURRENCY FIX 13-A
+//                    Thread surveyThread = new Thread(() -> {
+//                        Participant p = Survey.conductSurvey(sc);
+//                        synchronized (surveyParticipants) {
+//                            surveyParticipants.add(p);
+//                        }
+//                    });
+//                    surveyThread.start();
+//                    surveyThread.join();
+//
+//                    System.out.println("Survey saved! Total: " + surveyParticipants.size());
+
                     Thread surveyThread = new Thread(() -> {
-                        Participant p = Survey.conductSurvey(sc);
+                        Participant p = Survey.conductSurvey(new Scanner(System.in));
                         synchronized (surveyParticipants) {
                             surveyParticipants.add(p);
+                            System.out.println("✔ Survey completed by " + p.name);
+                            System.out.println("✔ Total surveys so far: " + surveyParticipants.size());
                         }
                     });
                     surveyThread.start();
-                    surveyThread.join();
+                    surveyThread.join();     //DEACTIVATE THIS IF CONCURRENT PROCESS NEEDED.--> BUT REMEMBER , ITS GOING TO BE MESSY IN CONSOLE
 
-                    System.out.println("Survey saved! Total: " + surveyParticipants.size());
+//                    System.out.println("🧵 Survey started in a separate thread...");                 //when concurrent processing(without join) is happening
+//                    System.out.println("You can continue using the menu while survey runs!");        //when concurrent processing(without join) is happening
+
                 }
+//                Enter CSV path (or leave empty):
 
                 else if (choice == 2) {
                     System.out.print("Enter CSV path (or leave empty): ");
@@ -533,6 +548,8 @@ public class TeamBuilder {
 
                             for (Participant p : surveyParticipants)
                                 builder.addParticipant(p);
+
+                            System.out.println("============participants============>"+ builder.participants.size());
 
                             int totalSkill = 0;
                             for (Participant p : builder.participants)
