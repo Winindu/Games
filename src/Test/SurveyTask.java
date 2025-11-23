@@ -14,7 +14,8 @@ class SurveyTask implements Runnable {
 
     @Override
     public void run() {
-        Participant p = Survey.conductSurvey(new Scanner(System.in));
+        ConsoleSurvey survey = new ConsoleSurvey(new Scanner(System.in));
+        Participant p = survey.conduct();   // <-- template method
         synchronized (surveyList) {
             surveyList.add(p);
         }
