@@ -183,6 +183,13 @@ public class TeamBuilder {
 
         return v;
     }
+    public int getBalancedTeamCount() {
+        int count = 0;
+        for (Team t : teams) {
+            if (checkViolations(t).isEmpty()) count++;
+        }
+        return count;
+    }
 
     // -------------------- OPTIMIZATION (Swapping) --------------------
     public void optimizeTeams() {

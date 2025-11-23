@@ -137,8 +137,23 @@ public class Main {
 
                         // ------------- VIEW TEAMS -------------------------
                         else if (sub == 3) {
-                            if (builder != null) builder.displayResults();
-                            else System.out.println("No teams formed yet!");
+                            if (builder != null) {
+                                builder.displayResults();
+
+                                int totalTeams = builder.teams.size();
+                                int balancedTeams = builder.getBalancedTeamCount();
+                                double percent = (balancedTeams * 100.0) / totalTeams;
+
+                                System.out.println("\n===== TEAM BALANCE SUMMARY =====");
+                                System.out.println("Total Teams        : " + totalTeams);
+                                System.out.println("Balanced Teams     : " + balancedTeams);
+                                System.out.printf("Percentage Balanced: %.2f%%\n", percent);
+                                System.out.println("================================\n");
+
+                            } else {
+                                System.out.println("No teams formed yet!");
+                            }
+
                         }
 
                         // ------------- EXPORT TEAMS -----------------------
