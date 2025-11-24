@@ -1,7 +1,5 @@
 ID,Name,Email,PreferredGame,SkillLevel,PreferredRole,PersonalityScore,PersonalityType
-P001,Participant_1,user1@university.edu,Chess,2,Strategist,95,Leader
-P002,Participant_2,user2@university.edu,FIFA,5,Attacker,80,Balanced
-P003,Participant_3,user3@university.edu,FIFA,4,Defender,66,Thinker
+P003,Eli Knox,eli.knox3@example.com,FIFA,8,Coordinator,64,Thinker
 P004,Participant_4,user4@university.edu,Basketball,4,Supporter,91,Leader
 P005,Participant_5,user5@university.edu,CS:GO,9,Coordinator,82,Balanced
 P006,Participant_6,user6@university.edu,CS:GO,2,Strategist,57,Thinker
@@ -99,7 +97,3 @@ P097,Participant_97,user97@university.edu,FIFA,3,Attacker,96,Leader
 P098,Participant_98,user98@university.edu,CS:GO,5,Defender,83,Balanced
 P099,Participant_99,user99@university.edu,Valorant,3,Supporter,66,Thinker
 P100,Participant_100,user100@university.edu,CS:GO,7,Coordinator,97,Leader
-1b9b8f3e-d085-45f7-b6c5-870b7d1455b0,df,d,df,8,Coordinator,48,Unknown
-6a08d1ae-2a7d-4ba3-92f0-a2a8ec6f87df,df,d,fd,5,Defender,60,Thinker
-f95c03de-a8fb-47de-bed8-d8b608d8b2e0,df,d,fdfd,5,Supporter,48,Unknown
-38c9907e-bc9a-4aad-beac-9c2830d43b98,df,d,gr,8,Strategist,52,Thinker

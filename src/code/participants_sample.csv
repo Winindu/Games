@@ -1,7 +1,7 @@
 ID,Name,Email,PreferredGame,SkillLevel,PreferredRole,PersonalityScore,PersonalityType
-P001,Participant_1,user1@university.edu,Chess,2,Strategist,95,Leader
-P002,Participant_2,user2@university.edu,FIFA,5,Attacker,80,Balanced
-P003,Participant_3,user3@university.edu,FIFA,4,Defender,66,Thinker
+P001,Carter Hayes,carter.hayes1@example.com,Chess,7,Defender,--,
+P002,Eli Wolfe,eli.wolfe2@example.com,FIFA,df,Attacker,64,
+P003,Eli Knox,eli.knox3@example.com,FIFA,8,Coordinator,64,
 P004,Participant_4,user4@university.edu,Basketball,4,Supporter,91,Leader
 P005,Participant_5,user5@university.edu,CS:GO,9,Coordinator,82,Balanced
 P006,Participant_6,user6@university.edu,CS:GO,2,Strategist,57,Thinker
