@@ -14,12 +14,21 @@ class SurveyTask implements Runnable {
 
     @Override
     public void run() {
-        ConsoleSurvey survey = new ConsoleSurvey(new Scanner(System.in));
-        Participant p = survey.conduct();   // <-- template method
-        synchronized (surveyList) {
-            surveyList.add(p);
+        try {
+            ConsoleSurvey survey = new ConsoleSurvey(new Scanner(System.in));
+            Participant p = survey.conduct();   // <-- any error here is caught
+
+            synchronized (surveyList) {
+                surveyList.add(p);
+            }
+
+            System.out.println("✔ Survey completed by " + p.name);
+
+        } catch (Exception e) {
+            System.out.println("⚠ An unexpected error occurred during the survey.");
+            System.out.println("⚠ The survey was not saved.");
+
         }
-        System.out.println("✔ Survey completed by " + p.name);
     }
 }
 
