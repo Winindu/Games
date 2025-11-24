@@ -5,6 +5,27 @@ import java.io.*;
 
 public class Main {
 
+    private static int readIntRange(Scanner sc, String message, int min, int max) {
+        int value;
+
+        while (true) {
+            System.out.print(message);
+
+            try {
+                value = Integer.parseInt(sc.nextLine());
+
+                if (value >= min && value <= max) {
+                    return value;
+                } else {
+                    System.out.println("❌ Value must be between " + min + " and " + max + ".");
+                }
+
+            } catch (Exception e) {
+                System.out.println("❌ Invalid number! Try again.");
+            }
+        }
+    }
+
     public static void main(String[] args) {
         try {
 
@@ -79,27 +100,43 @@ public class Main {
 
                         // ------------- SET CONSTRAINTS -------------------
                         if (sub == 1) {
-                            System.out.print("Team size: ");
-                            config.teamSize = Integer.parseInt(sc.nextLine());
 
-                            System.out.print("Game Cap: ");
-                            config.gameCap = Integer.parseInt(sc.nextLine());
+                            // TEAM SIZE: 2–12
+                            config.teamSize = readIntRange(sc,
+                                    "Team size (2–12): ",
+                                    2, 12);
 
-                            System.out.print("Min Roles: ");
-                            config.minRoles = Integer.parseInt(sc.nextLine());
+                            // GAME CAP: 1–teamSize
+                            config.gameCap = readIntRange(sc,
+                                    "Game Cap (1–" + config.teamSize + "): ",
+                                    1, config.teamSize);
 
-                            System.out.print("Min Leaders: ");
-                            config.minLeaders = Integer.parseInt(sc.nextLine());
+                            // MIN ROLES: 1–5
+                            config.minRoles = readIntRange(sc,
+                                    "Min Roles (1–5): ",
+                                    1, 5);
 
-                            System.out.print("Max Leaders: ");
-                            config.maxLeaders = Integer.parseInt(sc.nextLine());
+                            // MIN LEADERS: 0–5
+                            config.minLeaders = readIntRange(sc,
+                                    "Min Leaders (0–5): ",
+                                    0, 5);
 
-                            System.out.print("Min Thinkers: ");
-                            config.minThinkers = Integer.parseInt(sc.nextLine());
+                            // MAX LEADERS: must be ≥ minLeaders and ≤ 5
+                            config.maxLeaders = readIntRange(sc,
+                                    "Max Leaders (" + config.minLeaders + "–5): ",
+                                    config.minLeaders, 5);
 
-                            System.out.print("Max Thinkers: ");
-                            config.maxThinkers = Integer.parseInt(sc.nextLine());
+                            // MIN THINKERS: 0–5
+                            config.minThinkers = readIntRange(sc,
+                                    "Min Thinkers (0–5): ",
+                                    0, 5);
+
+                            // MAX THINKERS: must be ≥ minThinkers and ≤ 5
+                            config.maxThinkers = readIntRange(sc,
+                                    "Max Thinkers (" + config.minThinkers + "–5): ",
+                                    config.minThinkers, 5);
                         }
+
 
                         // ------------- FORM TEAMS (THREAD) ---------------
                         else if (sub == 2) {
