@@ -54,7 +54,9 @@ public class Main {
                     System.out.print("Enter CSV path (or leave empty): ");
                     String in = sc.nextLine();
 
-                    if (!in.trim().isEmpty()) csvPath = in;
+                    if (!in.trim().isEmpty())
+                        csvPath = in;   //csv path is saved
+
                     else if (csvPath == null) {
                         System.out.println("No previous CSV path found!");
                         continue;
@@ -112,16 +114,32 @@ public class Main {
                                     config.maxThinkers
                             );
 
+                            // -------------------------------
+                            // CSV PATH ERROR HANDLING HERE
+                            // -------------------------------
+                            try {
+                                builder.loadParticipants(csvPath);
 
-                            builder.loadParticipants(csvPath);
+                                // Add survey participants too
+                                for (Participant p : surveyParticipants)
+                                    builder.addParticipant(p);
 
-                            // Add survey participants too
-                            for (Participant p : surveyParticipants)
-                                builder.addParticipant(p);
+                                // SAVE combined CSV — also needs protection
+                                try {
+                                    builder.saveCombinedCSV("combined_participants.csv");
+                                    System.out.println("✔ Combined CSV saved as combined_participants.csv");
+                                } catch (Exception e) {
+                                    System.out.println("❌ Error saving combined CSV: " + e.getMessage());
+                                    System.out.println("Returning to Team Builder Menu...");
+                                    continue;   // go back to submenu safely
+                                }
 
-                            // SAVE combined CSV before forming teams
-                            builder.saveCombinedCSV("combined_participants.csv");
-                            System.out.println("✔ Combined CSV saved as combined_participants.csv");
+                            } catch (Exception e) {
+                                System.out.println("❌ Error loading CSV file!");
+                                System.out.println("Reason: " + e.getMessage());
+                                System.out.println("Please check the file path and try again.");
+                                continue;   // return to TEAM BUILDER MENU, not crash
+                            }
 
 
                             // Update global average skill

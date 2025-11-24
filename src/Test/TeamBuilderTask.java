@@ -11,8 +11,16 @@ class TeamBuilderTask implements Runnable {
 
     @Override
     public void run() {
-        builder.formTeams();
-        builder.optimizeTeams();
-        System.out.println("✔ Teams formed in background thread!");
+        try {
+            builder.formTeams();
+            builder.optimizeTeams();
+            System.out.println("✔ Teams formed in background thread!");
+        }
+        catch (Exception e) {
+            System.out.println("⚠ ERROR: Team formation failed due to an internal issue.");
+            System.out.println("⚠ Please check constraints, CSV quality, or try again.");
+            // Optional debugging:
+            // e.printStackTrace();
+        }
     }
 }
