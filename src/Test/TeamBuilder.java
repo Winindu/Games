@@ -67,66 +67,130 @@ public class TeamBuilder {
 //        globalAvgSkill = participants.isEmpty() ? 0 :
 //                (double) totalSkill / participants.size();
 //    }
+
+    private Participant validateAndCreate(String[] parts, int lineNum) {
+        if (parts.length < 7) {
+            System.out.println("⚠ Skipping line " + lineNum + ": Not enough columns");
+            return null;
+        }
+
+        String id = parts[0].trim();
+        String name = parts[1].trim();
+        String email = parts[2].trim();
+        String game = parts[3].trim();
+        String role = parts[5].trim();
+
+        int skill, personality;
+
+        try {
+            skill = Integer.parseInt(parts[4].trim());
+            personality = Integer.parseInt(parts[6].trim());
+        } catch (NumberFormatException e) {
+            System.out.println("⚠ Skipping line " + lineNum + ": Skill or PersonalityScore is not a number");
+            return null;
+        }
+
+        if (skill < 1 || skill > 10) {
+            System.out.println("⚠ Skipping line " + lineNum + ": Skill out of range 1–10");
+            return null;
+        }
+
+        if (personality < 1 || personality > 100) {
+            System.out.println("⚠ Skipping line " + lineNum + ": PersonalityScore out of range");
+            return null;
+        }
+
+        return new Participant(id, name, email, game, skill, role, personality);
+    }
+
     public void loadParticipants(String filename) throws IOException {
         if (filename == null)
             throw new IllegalArgumentException("CSV filename is null");
 
         BufferedReader br = new BufferedReader(new FileReader(filename));
-        String line = br.readLine(); // skip header
+        br.readLine(); // skip header
 
-        int totalSkill = 0;
         int lineNum = 1;
+        int totalSkill = 0;
 
+        String line;
         while ((line = br.readLine()) != null) {
             lineNum++;
-
             String[] parts = line.split(",");
 
-            // Must have at least 7 columns
-            if (parts.length < 7) {
-                System.out.println("⚠ Skipping line " + lineNum + ": Not enough columns");
-                continue;
-            }
+            Participant p = validateAndCreate(parts, lineNum);
+            if (p == null) continue; // skip invalid rows
 
-            String id = parts[0].trim();
-            String name = parts[1].trim();
-            String email = parts[2].trim();
-            String game = parts[3].trim();
-            String role = parts[5].trim();
-
-            int skill, personality;
-
-            // --- Parse numbers safely ---
-            try {
-                skill = Integer.parseInt(parts[4].trim());
-                personality = Integer.parseInt(parts[6].trim());
-            } catch (NumberFormatException e) {
-                System.out.println("⚠ Skipping line " + lineNum + ": Skill or PersonalityScore is not a number");
-                continue;
-            }
-
-            // --- Basic range checks (simple, not strict) ---
-            if (skill < 1 || skill > 10) {
-                System.out.println("⚠ Skipping line " + lineNum + ": Skill out of range 1–10");
-                continue;
-            }
-
-            if (personality < 1 || personality > 100) {
-                System.out.println("⚠ Skipping line " + lineNum + ": Invalid PersonalityScore");
-                continue;
-            }
-
-            // --- Create participant (personalityType auto-calculated) ---
-            participants.add(new Participant(id, name, email, game, skill, role, personality));
-            totalSkill += skill;
+            participants.add(p);
+            totalSkill += p.skillLevel;
         }
 
         br.close();
 
-        // Compute global average
         globalAvgSkill = participants.isEmpty() ? 0 :
                 (double) totalSkill / participants.size();
     }
+
+
+//    public void loadParticipants(String filename) throws IOException {
+//        if (filename == null)
+//            throw new IllegalArgumentException("CSV filename is null");
+//
+//        BufferedReader br = new BufferedReader(new FileReader(filename));
+//        String line = br.readLine(); // skip header
+//
+//        int totalSkill = 0;
+//        int lineNum = 1;
+//        while ((line = br.readLine()) != null) {
+//            lineNum++;
+//
+//            String[] parts = line.split(",");
+//
+//            // Must have at least 7 columns
+//            if (parts.length < 7) {
+//                System.out.println("⚠ Skipping line " + lineNum + ": Not enough columns");
+//                continue;
+//            }
+//
+//            String id = parts[0].trim();
+//            String name = parts[1].trim();
+//            String email = parts[2].trim();
+//            String game = parts[3].trim();
+//            String role = parts[5].trim();
+//
+//            int skill, personality;
+//
+//
+//            // --- Parse numbers safely ---
+//            try {
+//                skill = Integer.parseInt(parts[4].trim());
+//                personality = Integer.parseInt(parts[6].trim());
+//            } catch (NumberFormatException e) {
+//                System.out.println("⚠ Skipping line " + lineNum + ": Skill or PersonalityScore is not a number");
+//                continue;
+//            }
+//
+//            // --- Basic range checks (simple, not strict) ---
+//            if (skill < 1 || skill > 10) {
+//                System.out.println("⚠ Skipping line " + lineNum + ": Skill out of range 1–10");
+//                continue;
+//            }
+//
+//            if (personality < 1 || personality > 100) {
+//                System.out.println("⚠ Skipping line " + lineNum + ": Invalid PersonalityScore");
+//                continue;
+//            }
+//
+//            // --- Create participant (personalityType auto-calculated) ---
+//            participants.add(new Participant(id, name, email, game, skill, role, personality));
+//            totalSkill += skill;
+//        }
+//        br.close();
+//
+//        // Compute global average
+//        globalAvgSkill = participants.isEmpty() ? 0 :
+//                (double) totalSkill / participants.size();
+//    }
 
     // -------------------- SORTING --------------------
     private void sortParticipants() {
