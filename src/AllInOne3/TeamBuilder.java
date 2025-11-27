@@ -1,5 +1,7 @@
 package AllInOne3;
 
+import TeamMate.SurveyTask;
+
 import java.io.*;
 import java.util.*;
 
@@ -117,86 +119,88 @@ class Team {
         for (Participant p : members) sb.append("  - ").append(p).append("\n");
         return sb.toString();
     }
-}
 
-class Survey {
-    private static final List<String> VALID_ROLES = Arrays.asList(
-            "Defender", "Supporter", "Coordinator", "Strategist", "Attacker"
-    );
-
-    public static Participant conductSurvey(Scanner sc) {
-        System.out.println("=== TeamMate Survey ===");
-
-        System.out.print("Enter Name: ");
-        String name = sc.nextLine();
-
-        System.out.print("Enter Email: ");
-        String email = sc.nextLine();
-
-        System.out.print("Enter Preferred Game: ");
-        String game = sc.nextLine();
-
-        int skillLevel = -1;
-        while (skillLevel < 1 || skillLevel > 10) {
-            System.out.print("Enter Skill Level (1–10): ");
-            try {
-                skillLevel = Integer.parseInt(sc.nextLine().trim());
-            } catch (Exception ignored) {}
-        }
-
-        String role = "";
-        while (true) {
-            System.out.println("\nChoose Preferred Role:");
-            for (String r : VALID_ROLES) System.out.println("- " + r);
-
-            role = sc.nextLine().trim();
-            if (VALID_ROLES.contains(role)) break;
-            System.out.println("Invalid role!");
-        }
-
-        String[] questions = {
-                "I enjoy taking the lead.",
-                "I prefer analyzing situations.",
-                "I work well with others.",
-                "I stay calm under pressure.",
-                "I like quick decision-making."
-        };
-
-        int total = 0;
-        for (int i = 0; i < 5; i++) {
-            int ans = 0;
-            while (ans < 1 || ans > 5) {
-                System.out.print("Q" + (i + 1) + ": ");
-                try {
-                    ans = Integer.parseInt(sc.nextLine().trim());
-                } catch (Exception ignored) {}
-            }
-            total += ans;
-        }
-
-        int scaledScore = total * 4;
-
-        return new Participant(
-                UUID.randomUUID().toString(),
-                name, email, game, skillLevel, role, scaledScore
+    static class Survey {
+        private static final List<String> VALID_ROLES = Arrays.asList(
+                "Defender", "Supporter", "Coordinator", "Strategist", "Attacker"
         );
-    }
-}
 
-class SurveyTask implements Runnable {
-    private List<Participant> surveyList;
+        public static Participant conductSurvey(Scanner sc) {
+            System.out.println("=== TeamMate Survey ===");
 
-    public SurveyTask(List<Participant> surveyList) {
-        this.surveyList = surveyList;
-    }
+            System.out.print("Enter Name: ");
+            String name = sc.nextLine();
 
-    @Override
-    public void run() {
-        Participant p = Survey.conductSurvey(new Scanner(System.in));
-        synchronized (surveyList) {
-            surveyList.add(p);
+            System.out.print("Enter Email: ");
+            String email = sc.nextLine();
+
+            System.out.print("Enter Preferred Game: ");
+            String game = sc.nextLine();
+
+            int skillLevel = -1;
+            while (skillLevel < 1 || skillLevel > 10) {
+                System.out.print("Enter Skill Level (1–10): ");
+                try {
+                    skillLevel = Integer.parseInt(sc.nextLine().trim());
+                } catch (Exception ignored) {
+                }
+            }
+
+            String role = "";
+            while (true) {
+                System.out.println("\nChoose Preferred Role:");
+                for (String r : VALID_ROLES) System.out.println("- " + r);
+
+                role = sc.nextLine().trim();
+                if (VALID_ROLES.contains(role)) break;
+                System.out.println("Invalid role!");
+            }
+
+            String[] questions = {
+                    "I enjoy taking the lead.",
+                    "I prefer analyzing situations.",
+                    "I work well with others.",
+                    "I stay calm under pressure.",
+                    "I like quick decision-making."
+            };
+
+            int total = 0;
+            for (int i = 0; i < 5; i++) {
+                int ans = 0;
+                while (ans < 1 || ans > 5) {
+                    System.out.print("Q" + (i + 1) + ": ");
+                    try {
+                        ans = Integer.parseInt(sc.nextLine().trim());
+                    } catch (Exception ignored) {
+                    }
+                }
+                total += ans;
+            }
+
+            int scaledScore = total * 4;
+
+            return new Participant(
+                    UUID.randomUUID().toString(),
+                    name, email, game, skillLevel, role, scaledScore
+            );
         }
-        System.out.println("✔ Survey completed by " + p.name);
+    }
+
+    static class SurveyTask implements Runnable {
+        private List<Participant> surveyList;
+
+        public SurveyTask(List<Participant> surveyList) {
+            this.surveyList = surveyList;
+        }
+
+        @Override
+        public void run() {
+            Participant p = Survey.conductSurvey(new Scanner(System.in));
+            synchronized (surveyList) {
+                surveyList.add(p);
+            }
+            System.out.println("✔ Survey completed by " + p.name);
+        }
     }
 }
 
