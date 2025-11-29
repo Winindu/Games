@@ -1,10 +1,13 @@
 package Test;
 
 //package AllInOne3;
-
+import java.util.logging.Logger;
 import java.util.*;
 
 class Team {
+
+    private static final Logger logger = Logger.getLogger(Team.class.getName());
+
     int teamId;
     List<Participant> members;
     Map<String, Integer> gameCount;
@@ -25,6 +28,8 @@ class Team {
         personalityCount.put("Unknown", 0);
 
         this.avgSkill = 0.0;
+        logger.info("Team " + teamId + " created.");
+
     }
 
     public void addMember(Participant p) {
@@ -34,6 +39,8 @@ class Team {
         personalityCount.put(p.personalityType,
                 personalityCount.get(p.personalityType) + 1);
         updateAvgSkill();
+        logger.info("Added participant " + p.id + " to Team " + teamId +
+                ". Size=" + members.size());
     }
 
     public void removeMember(Participant p) {
@@ -50,6 +57,9 @@ class Team {
         for (Participant m : members) roles.add(m.role);
 
         updateAvgSkill();
+        logger.info("Removed participant " + p.id +
+                " from Team " + teamId +
+                ". Size=" + members.size());
     }
 
     private void updateAvgSkill() {
@@ -60,6 +70,8 @@ class Team {
         int total = 0;
         for (Participant p : members) total += p.skillLevel;
         avgSkill = (double) total / members.size();
+        logger.fine("Team " + teamId + " average skill updated: " + avgSkill);
+
     }
 
     public boolean isFull(int teamSize) {
