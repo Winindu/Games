@@ -7,15 +7,15 @@ public class Config {
     private static Config instance;
 
     // Default constraint values
-    public int teamSize = 5;
-    public int gameCap = 2;
-    public int minRoles = 3;
+    int teamSize = 5;
+    int gameCap = 2;
+    int minRoles = 3;
 
-    public int minLeaders = 1;
-    public int maxLeaders = 1;
+    int minLeaders = 1;
+    int maxLeaders = 1;
 
-    public int minThinkers = 1;
-    public int maxThinkers = 2;
+    int minThinkers = 1;
+    int maxThinkers = 2;
 
     private Config() {}  // private constructor
 
