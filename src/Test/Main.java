@@ -14,7 +14,7 @@ public class Main {
             LogManager.getLogManager().reset();
 
             // Create a file handler
-            FileHandler fileHandler = new FileHandler("app.log", true);
+            FileHandler fileHandler = new FileHandler("app.log", true);// set this to Falsee, if u want to overwrite app.log
             // "true" = append to log file instead of overwriting
 
             fileHandler.setLevel(Level.ALL);

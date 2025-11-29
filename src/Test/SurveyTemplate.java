@@ -9,8 +9,8 @@ public abstract class SurveyTemplate {
         String name = askName();
         String email = askEmail();
         String game = askGame();
-        int skill = askSkill();
         String role = askRole();
+        int skill = askSkill();
         int personality = askPersonalityScore();
 
         return new Participant(
