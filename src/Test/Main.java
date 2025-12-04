@@ -19,7 +19,7 @@ public class Main {
 
             fileHandler.setLevel(Level.ALL);
             fileHandler.setFormatter(new SimpleFormatter());  // readable text format
-
+//hallo
             Logger rootLogger = Logger.getLogger("");
             rootLogger.addHandler(fileHandler);   // send all logs to file
 
