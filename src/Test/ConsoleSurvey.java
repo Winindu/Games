@@ -15,15 +15,42 @@ public class ConsoleSurvey extends SurveyTemplate {
         this.sc = sc;
     }
 
+//    protected String askName() {
+//        System.out.print("Enter Name: ");
+//        return sc.nextLine();
+//    }
     protected String askName() {
-        System.out.print("Enter Name: ");
-        return sc.nextLine();
+        while (true) {
+            System.out.print("Enter Name: ");
+            String name = sc.nextLine().trim();
+
+            if (!name.isEmpty()) {
+                return name;
+            }
+
+            System.out.println("Name cannot be empty! Please try again.");
+        }
     }
 
+
     protected String askEmail() {
-        System.out.print("Enter Email: ");
-        return sc.nextLine();
+        while (true) {
+            System.out.print("Enter Email: ");
+            String email = sc.nextLine().trim();
+
+            // Simple validation: must contain '@' and '.'
+            if (email.contains("@") && email.contains(".") && email.indexOf('@') < email.lastIndexOf('.')) {
+                return email;
+            }
+
+            System.out.println("Invalid email format! Please try again.");
+        }
     }
+
+//    protected String askEmail() {
+//        System.out.print("Enter Email: ");
+//        return sc.nextLine();
+//    }
 
     protected String askGame() {
         System.out.print("Enter Preferred Game: ");
