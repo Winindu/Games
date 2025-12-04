@@ -14,14 +14,18 @@ public class Main {
             LogManager.getLogManager().reset();
 
             // Create a file handler
-            FileHandler fileHandler = new FileHandler("app.log", true);// set this to Falsee, if u want to overwrite app.log
+            FileHandler fileHandler = new FileHandler("app.log", false);// set this to Falsee, if u want to overwrite app.log
             // "true" = append to log file instead of overwriting
 
             fileHandler.setLevel(Level.ALL);
             fileHandler.setFormatter(new SimpleFormatter());  // readable text format
 
             Logger rootLogger = Logger.getLogger("");
+            rootLogger.setLevel(Level.ALL);
             rootLogger.addHandler(fileHandler);   // send all logs to file
+
+            logger.setUseParentHandlers(true);
+            logger.setLevel(Level.ALL);
 
         } catch (IOException e) {
             System.err.println("Failed to set up logger file handler");
