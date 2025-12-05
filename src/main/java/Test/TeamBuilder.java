@@ -224,8 +224,14 @@ public class TeamBuilder {
     private List<String> checkViolations(Team t) {
         List<String> v = new ArrayList<>();
 
-        for (var e : t.gameCount.entrySet()) {
-            if (e.getValue() > gameCap) v.add("Game cap exceeded");
+//        for (var e : t.gameCount.entrySet()) {
+//            if (e.getValue() > gameCap) v.add("Game cap exceeded");
+//        }
+
+        for (Map.Entry<String, Integer> entry : t.gameCount.entrySet()) {
+            if (entry.getValue() > gameCap) {
+                v.add("Game cap exceeded: " + entry.getKey());
+            }
         }
 
         if (t.roles.size() < minRoles) v.add("Insufficient roles");
